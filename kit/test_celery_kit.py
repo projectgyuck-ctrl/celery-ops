@@ -1,0 +1,87 @@
+import copy, json, pathlib, pytest
+from celery_kit import validate, build, subid, lead_time_hours, DISCLOSURE, SITE_NOTICE
+
+BASE = {
+    "slug": "sample-bowl", "no": 300, "category": "주방·실생활", "celeb": "홍길동",
+    "show": "나 혼자 산다", "episode": "700회", "broadcast_date": "2026-12-11",
+    "brand": "예시브랜드", "product": "예시 그릇",
+    "price": {"list_price": "29,000원", "checked_price": "25,000원", "checked_at": "2026-12-12", "store": "쿠팡"},
+    "description": "홍길동이 아침상에 올린 흰색 그릇.",
+    "sources": [
+        {"outlet": "A일보", "date": "2026-12-12", "title": "기사1", "url": "https://a.example/1"},
+        {"outlet": "B뉴스", "date": "2026-12-12", "title": "기사2", "url": "https://b.example/2"}],
+    "ppl": "미확인", "image_source": "브랜드 공식",
+    "links": [{"label": "쿠팡", "url": "https://link.coupang.com/a/xyz", "affiliate": True}],
+}
+def item(**kw):
+    d = copy.deepcopy(BASE); d.update(kw); return d
+
+def test_valid_item_has_no_errors():
+    assert validate(item()) == []
+
+def test_requires_two_sources():
+    errs = validate(item(sources=BASE["sources"][:1]))
+    assert any("출처" in e for e in errs)
+
+@pytest.mark.parametrize("word", ["최저가", "역대급", "핫딜", "특가", "강추", "대박"])
+def test_blocks_hype_words(word):
+    assert any("과장" in e for e in validate(item(description=f"{word} 그릇.")))
+
+@pytest.mark.parametrize("phrase", ["좋아하는 것 같아요", "아마 매일 쓸", "이유였을 거예요", "추정"])
+def test_blocks_speculation(phrase):
+    assert any("추측" in e for e in validate(item(description=phrase)))
+
+def test_ppl_status_required():
+    assert any("PPL" in e for e in validate(item(ppl="")))
+    assert any("PPL" in e for e in validate(item(ppl="모름")))
+
+def test_blocks_broadcast_capture_image():
+    assert any("방송 캡처" in e for e in validate(item(image_source="방송 캡처")))
+
+def test_checked_price_needs_date():
+    p = dict(BASE["price"]); p["checked_at"] = ""
+    assert any("확인일" in e for e in validate(item(price=p)))
+
+def test_disclosure_is_first_line_when_affiliate():
+    out = build(item())
+    assert out["blog"].splitlines()[0] == DISCLOSURE
+    assert out["threads"].splitlines()[0] == DISCLOSURE
+
+def test_no_disclosure_without_affiliate_links():
+    out = build(item(links=[{"label": "공식몰", "url": "https://brand.example", "affiliate": False}]))
+    assert DISCLOSURE not in out["blog"]
+
+def test_site_entry_matches_site_format():
+    s = build(item())["site"]
+    assert s["header"] == "No. 300 · 주방·실생활 · 홍길동 리빙템 기록"
+    assert s["brand_line"] == "예시브랜드 · 나 혼자 산다 700회"
+    assert s["price_line"] == "정가 29,000원 · 확인가 25,000원 (쿠팡, 2026-12-12 확인가 기준)"
+    assert s["sources"][0] == "A일보(2026.12.12) — 기사1"
+    assert s["notice"] == SITE_NOTICE
+    assert s["ppl_line"] == "PPL(협찬) 여부: 확인 중"
+
+def test_ppl_line_variants():
+    assert build(item(ppl="비협찬"))["site"]["ppl_line"] == "PPL(협찬) 여부: 협찬 아님 (확인됨)"
+
+def test_sponsored_items_are_blocked():
+    assert any("싣지 않음" in e for e in validate(item(ppl="협찬")))
+
+def test_subid_per_channel():
+    assert subid("blog", "sample-bowl") == "blog_sample-bowl"
+    out = build(item())
+    assert "blog_sample-bowl" in out["blog"] and "threads_sample-bowl" in out["threads"]
+    assert out["site"]["links"][0]["subid"] == "site_sample-bowl"
+
+def test_threads_within_500_chars():
+    assert len(build(item())["threads"]) <= 500
+
+def test_build_refuses_invalid_item():
+    with pytest.raises(ValueError):
+        build(item(sources=[]))
+
+def test_draft_mode_stamps_blocking_reasons():
+    out = build(item(sources=BASE["sources"][:1]), draft=True)
+    assert out["blog"].startswith("[게시 불가 · 초안]")
+
+def test_lead_time_hours():
+    assert lead_time_hours("2026-12-11 23:10", "2026-12-12 08:40") == 9.5

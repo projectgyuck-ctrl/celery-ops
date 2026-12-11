@@ -1,0 +1,94 @@
+"""셀러리 화제템 키트: 사실 확인 양식(JSON) 하나로 사이트 항목·블로그 글·스레드 글을 만든다.
+규칙을 어기면 게시용 결과를 만들지 않는다.  사용법: python celery_kit.py item.json [--draft] [--out DIR]"""
+import json, sys, pathlib, argparse
+from datetime import datetime
+
+DISCLOSURE = "[제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요."
+SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."
+HYPE = ["최저가", "역대급", "핫딜", "특가", "강추", "대박", "무조건", "미친 가격"]
+SPECULATION = ["것 같", "아마", "였을 거", "일 거", "추정", "듯해", "듯한"]
+PPL_LINE = {"협찬": "방송 협찬 제품", "비협찬": "협찬 아님 (확인됨)", "미확인": "확인 중"}
+REQUIRED = ["slug", "no", "category", "celeb", "show", "broadcast_date", "brand", "product", "description"]
+
+def subid(channel, slug):
+    return f"{channel}_{slug}"
+
+def _texts(it):
+    return [it.get("description", ""), it.get("product", "")] + [l.get("label", "") for l in it.get("links", [])]
+
+def validate(it):
+    errs = [f"필수 항목 없음: {k}" for k in REQUIRED if not str(it.get(k, "")).strip()]
+    if len(it.get("sources", [])) < 2:
+        errs.append(f"출처 2개 이상 필요 (현재 {len(it.get('sources', []))}개)")
+    if it.get("ppl") not in PPL_LINE:
+        errs.append("PPL(협찬) 여부를 협찬/비협찬/미확인 중 하나로 적어야 함")
+    elif it.get("ppl") == "협찬":
+        errs.append("PPL(협찬) 제품은 싣지 않음 (유료광고·협찬·모델/앰배서더·홈쇼핑·화보 제외 규칙)")
+    if it.get("image_source") == "방송 캡처":
+        errs.append("방송 캡처 이미지는 쓸 수 없음 (브랜드 공식·직접 촬영만)")
+    p = it.get("price", {})
+    if p.get("checked_price") and not p.get("checked_at"):
+        errs.append("확인가에는 확인일이 있어야 함")
+    for t in _texts(it):
+        errs += [f"과장 표현 금지: '{w}'" for w in HYPE if w in t]
+        errs += [f"추측 표현 금지(팩트만): '{w}'" for w in SPECULATION if w in t]
+    return errs
+
+def _dot(d):  # 2026-12-12 -> 2026.12.12
+    y, m, dd = d.split("-"); return f"{y}.{int(m)}.{int(dd)}"
+
+def _price_line(p):
+    s = f"정가 {p['list_price']}" if p.get("list_price") else ""
+    if p.get("checked_price"):
+        s += f" · 확인가 {p['checked_price']} ({p.get('store', '')}, {p['checked_at']} 확인가 기준)"
+    if p.get("status"):
+        s += f" {p['status']}"
+    return s.strip(" ·")
+
+def build(it, draft=False):
+    errs = validate(it)
+    if errs and not draft:
+        raise ValueError("; ".join(errs))
+    affiliate = any(l.get("affiliate") for l in it.get("links", []))
+    ep = f" {it['episode']}" if it.get("episode") else ""
+    srcs = [f"{s['outlet']}({_dot(s['date'])}) — {s['title']}" for s in it.get("sources", [])]
+    ppl = f"PPL(협찬) 여부: {PPL_LINE.get(it.get('ppl'), '확인 필요')}"
+    price = _price_line(it.get("price", {}))
+    def links(ch):
+        return [dict(l, subid=subid(ch, it["slug"])) for l in it.get("links", [])]
+    site = {"slug": it["slug"], "url": f"/item/{it['slug']}/",
+            "header": f"No. {it['no']} · {it['category']} · {it['celeb']} 리빙템 기록",
+            "brand_line": f"{it['brand']} · {it['show']}{ep}", "product": it["product"],
+            "price_line": price, "description": it["description"], "ppl_line": ppl,
+            "source_label": "등장 출처", "sources": srcs, "links": links("site"), "notice": SITE_NOTICE}
+    title = f"{it['show']} {it['celeb']} {it['product']} 정보 | {it['brand']} 가격·출처"
+    blog = ([DISCLOSURE, ""] if affiliate else []) + [
+        f"# {title}", "", "## 방송에 나온 장면", it["description"], f"({it['show']}{ep}, {it['broadcast_date']} 방송)", "",
+        "## 제품 정보", f"- 브랜드: {it['brand']}", f"- 제품명: {it['product']}", f"- 가격: {price}", f"- {ppl}", "",
+        "## 출처", *[f"- {s} {src['url']}" for s, src in zip(srcs, it.get("sources", []))], "",
+        "## 구매 링크", *[f"- {l['label']}: {l['url']} (추적 ID {l['subid']})" for l in links("blog")], "",
+        f"셀러리 아카이브에서 더 보기: /item/{it['slug']}/", "", SITE_NOTICE]
+    threads = ([DISCLOSURE] if affiliate else []) + [
+        f"{it['show']}에서 {it['celeb']} 님 집에 나온 {it['product']}.", it["description"], price,
+        f"출처: {srcs[0] if srcs else '확인 필요'}", "여러분 집이라면 어디에 둘 것 같아요?",
+        f"링크: /item/{it['slug']}/?src={subid('threads', it['slug'])}"]
+    out = {"site": site, "blog": "\n".join(blog), "threads": "\n".join(threads)}
+    if errs:
+        stamp = "[게시 불가 · 초안] " + " / ".join(errs)
+        out["blog"] = stamp + "\n\n" + out["blog"]; out["threads"] = stamp + "\n\n" + out["threads"]; site["blocked"] = errs
+    return out
+
+def lead_time_hours(aired, published):
+    f = "%Y-%m-%d %H:%M"
+    return round((datetime.strptime(published, f) - datetime.strptime(aired, f)).total_seconds() / 3600, 1)
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("item"); ap.add_argument("--draft", action="store_true"); ap.add_argument("--out", default=".")
+    a = ap.parse_args(); it = json.loads(pathlib.Path(a.item).read_text(encoding="utf-8"))
+    errs = validate(it)
+    if errs and not a.draft:
+        print("게시 불가:\n- " + "\n- ".join(errs)); sys.exit(1)
+    o = build(it, draft=a.draft); d = pathlib.Path(a.out) / it["slug"]; d.mkdir(parents=True, exist_ok=True)
+    (d / "site_entry.json").write_text(json.dumps(o["site"], ensure_ascii=False, indent=2), encoding="utf-8")
+    (d / "blog.md").write_text(o["blog"], encoding="utf-8"); (d / "threads.txt").write_text(o["threads"], encoding="utf-8")
+    print(("초안(게시 불가) " if errs else "게시 가능 ") + str(d))

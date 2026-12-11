@@ -1,0 +1,15 @@
+{
+  "slug": "셀럽-제품 영문 소문자 (예: kimshinyoung-disney-bowl)",
+  "no": 0, "category": "주방·실생활 / 욕실·향 / 침실 등 사이트 분류", "celeb": "",
+  "show": "", "episode": "", "broadcast_date": "YYYY-MM-DD",
+  "brand": "", "product": "",
+  "price": {"list_price": "", "checked_price": "", "checked_at": "YYYY-MM-DD", "store": "", "status": ""},
+  "description": "방송에서 실제로 보인 장면 한 줄 (추측·평가 금지)",
+  "sources": [
+    {"outlet": "", "date": "YYYY-MM-DD", "title": "", "url": ""},
+    {"outlet": "", "date": "YYYY-MM-DD", "title": "", "url": ""}
+  ],
+  "ppl": "협찬 / 비협찬 / 미확인",
+  "image_source": "브랜드 공식 / 직접 촬영 / 없음",
+  "links": [{"label": "쿠팡", "url": "", "affiliate": true}]
+}
