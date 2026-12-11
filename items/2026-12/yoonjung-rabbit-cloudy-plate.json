@@ -1,0 +1,42 @@
+{
+  "slug": "yoonjung-rabbit-cloudy-plate",
+  "no": 218,
+  "category": "주방·실생활",
+  "celeb": "장윤정",
+  "show": "유튜브 〈장공장장윤정〉",
+  "episode": "채널 1주년 기념 영상",
+  "broadcast_date": "2026-11-26",
+  "brand": "정희진도자기 (JUNGHEEJINCERAMIC)",
+  "brand_ko": "정희진도자기",
+  "product": "래빗클라우디 접시 (Rabbit Cloudy)",
+  "price": {
+    "list_price": "180,000원",
+    "checked_price": "158,400원 (12% 할인)",
+    "checked_at": "2026-12-12",
+    "store": "29CM",
+    "status": "배송비 4,000원(8만 원 이상 무료)"
+  },
+  "description": "장윤정이 유튜브 1주년 영상에서 도자기를 만들러 갔던 공방의 그릇이라며 가운데에 토끼를 올린 '래빗클라우디' 접시를 들어 보였고, '정희진 도자기' 제품이라며 판교 매장과 온라인에서 살 수 있다고 소개했습니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈장공장장윤정〉",
+      "date": "2026-11-26",
+      "title": "여러분이 궁금해하시는 거 다 가져왔어요 그러니까 이거 사셔",
+      "url": "https://www.youtube.com/watch?v=l0l3ei7P-L4"
+    },
+    {
+      "outlet": "트렌드비즈",
+      "date": "2026-11-30",
+      "title": "장윤정, 1년 만의 소통…애착 운동화부터 '타임지 선정' 생리대까지 대방출",
+      "url": "https://www.trendbiz.co.kr/news/articleView.html?idxno=19483"
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "본인 유튜브 채널과 언론 기사에서 공방에서 만든 그릇으로 소개 — 이 제품에 협찬·유료광고 표기 없음. 같은 영상에 이너시아 생리대 광고 구간이 따로 있으나 이 접시와는 별건(2026-12-12 확인).",
+  "image_source": "브랜드 공식",
+  "image_note": "정희진도자기 브랜드가 29CM 브랜드관에 올린 제품 컷. 방송·유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "29CM", "url": "https://www.29cm.co.kr/products/2695829", "affiliate": false},
+    {"label": "프린트베이커리", "url": "https://www.printbakery.com/product/%EB%9E%98%EB%B9%97%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%94%94-%EC%A0%91%EC%8B%9C/21262/", "affiliate": false}
+  ]
+}
