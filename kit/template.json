@@ -3,11 +3,11 @@
   "no": 0, "category": "주방·실생활 / 욕실·향 / 침실 등 사이트 분류", "celeb": "",
   "show": "", "episode": "", "broadcast_date": "YYYY-MM-DD",
   "brand": "", "product": "",
-  "price": {"list_price": "", "checked_price": "", "checked_at": "YYYY-MM-DD", "store": "", "status": ""},
+  "price": {"list_price": "", "checked_price": "", "checked_at": "YYYY-MM-DD", "store": "", "status": "", "price_note": ""},
   "description": "방송에서 실제로 보인 장면 한 줄 (추측·평가 금지)",
   "sources": [
-    {"outlet": "", "date": "YYYY-MM-DD", "title": "", "url": ""},
-    {"outlet": "", "date": "YYYY-MM-DD", "title": "", "url": ""}
+    {"outlet": "", "date": "YYYY-MM-DD", "title": "", "url": "", "evidence": "제품이 나오는 시각 또는 기사 속 문장 그대로"},
+    {"outlet": "", "date": "YYYY-MM-DD", "title": "", "url": "", "evidence": "제품이 나오는 시각 또는 기사 속 문장 그대로"}
   ],
   "ppl": "협찬 / 비협찬 / 미확인",
   "image_source": "브랜드 공식 / 직접 촬영 / 없음",

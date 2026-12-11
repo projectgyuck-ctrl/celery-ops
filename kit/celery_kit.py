@@ -1,7 +1,8 @@
 """셀러리 화제템 키트: 사실 확인 양식(JSON) 하나로 사이트 항목·블로그 글·스레드 글을 만든다.
 규칙을 어기면 게시용 결과를 만들지 않는다.  사용법: python celery_kit.py item.json [--draft] [--out DIR]"""
 import json, sys, pathlib, argparse
-from datetime import datetime
+from datetime import datetime, date
+from zoneinfo import ZoneInfo
 
 DISCLOSURE = "[제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요."
 SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."
@@ -16,8 +17,21 @@ def subid(channel, slug):
 def _texts(it):
     return [it.get("description", ""), it.get("product", "")] + [l.get("label", "") for l in it.get("links", [])]
 
-def validate(it):
+def _future_dates(it, today):
+    found = [("방송일", it.get("broadcast_date", "")), ("가격 확인일", it.get("price", {}).get("checked_at", ""))]
+    found += [(f"출처 날짜({s.get('outlet', '')})", s.get("date", "")) for s in it.get("sources", [])]
+    errs = []
+    for name, d in found:
+        try:
+            if d and datetime.strptime(d, "%Y-%m-%d").date() > today:
+                errs.append(f"{name}이 미래 날짜: {d} (오늘 {today})")
+        except ValueError:
+            errs.append(f"{name} 형식 오류: {d} (YYYY-MM-DD)")
+    return errs
+
+def validate(it, today=None):
     errs = [f"필수 항목 없음: {k}" for k in REQUIRED if not str(it.get(k, "")).strip()]
+    errs += _future_dates(it, today or datetime.now(ZoneInfo("Asia/Seoul")).date())  # 한국 날짜 기준
     if len(it.get("sources", [])) < 2:
         errs.append(f"출처 2개 이상 필요 (현재 {len(it.get('sources', []))}개)")
     if it.get("ppl") not in PPL_LINE:

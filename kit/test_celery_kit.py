@@ -3,13 +3,13 @@ from celery_kit import validate, build, subid, lead_time_hours, DISCLOSURE, SITE
 
 BASE = {
     "slug": "sample-bowl", "no": 300, "category": "주방·실생활", "celeb": "홍길동",
-    "show": "나 혼자 산다", "episode": "700회", "broadcast_date": "2026-12-11",
+    "show": "나 혼자 산다", "episode": "700회", "broadcast_date": "2026-12-08",
     "brand": "예시브랜드", "product": "예시 그릇",
-    "price": {"list_price": "29,000원", "checked_price": "25,000원", "checked_at": "2026-12-12", "store": "쿠팡"},
+    "price": {"list_price": "29,000원", "checked_price": "25,000원", "checked_at": "2026-12-09", "store": "쿠팡"},
     "description": "홍길동이 아침상에 올린 흰색 그릇.",
     "sources": [
-        {"outlet": "A일보", "date": "2026-12-12", "title": "기사1", "url": "https://a.example/1"},
-        {"outlet": "B뉴스", "date": "2026-12-12", "title": "기사2", "url": "https://b.example/2"}],
+        {"outlet": "A일보", "date": "2026-12-09", "title": "기사1", "url": "https://a.example/1"},
+        {"outlet": "B뉴스", "date": "2026-12-09", "title": "기사2", "url": "https://b.example/2"}],
     "ppl": "미확인", "image_source": "브랜드 공식",
     "links": [{"label": "쿠팡", "url": "https://link.coupang.com/a/xyz", "affiliate": True}],
 }
@@ -55,8 +55,8 @@ def test_site_entry_matches_site_format():
     s = build(item())["site"]
     assert s["header"] == "No. 300 · 주방·실생활 · 홍길동 리빙템 기록"
     assert s["brand_line"] == "예시브랜드 · 나 혼자 산다 700회"
-    assert s["price_line"] == "정가 29,000원 · 확인가 25,000원 (쿠팡, 2026-12-12 확인가 기준)"
-    assert s["sources"][0] == "A일보(2026.12.12) — 기사1"
+    assert s["price_line"] == "정가 29,000원 · 확인가 25,000원 (쿠팡, 2026-12-09 확인가 기준)"
+    assert s["sources"][0] == "A일보(2026.12.9) — 기사1"
     assert s["notice"] == SITE_NOTICE
     assert s["ppl_line"] == "PPL(협찬) 여부: 확인 중"
 
@@ -94,3 +94,24 @@ def test_search_index_entry_matches_site_index_format():
     e = build(item(brand_ko="예시"))["index_entry"]
     assert e == {"u": "/item/sample-bowl/", "n": "예시 그릇", "b": "예시브랜드", "s": "예시브랜드 (예시)",
                  "c": "홍길동", "k": "주방·실생활", "p": "25,000원", "i": "/products/sample-bowl.jpg"}
+
+from datetime import date
+def test_future_checked_date_is_blocked():
+    errs = validate(item(), today=date(2026, 12, 8))
+    assert any("가격 확인일이 미래 날짜" in e for e in errs)
+
+def test_dates_on_or_before_today_pass():
+    assert validate(item(), today=date(2026, 12, 12)) == []
+
+def test_bad_date_format_is_reported():
+    assert any("형식 오류" in e for e in validate(item(broadcast_date="12/11"), today=date(2026, 12, 12)))
+
+def test_default_today_uses_korean_date(monkeypatch):
+    import celery_kit
+    class FakeDT(celery_kit.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return celery_kit.datetime(2026, 12, 11, 21, 45, tzinfo=celery_kit.ZoneInfo("UTC")).astimezone(tz)
+    monkeypatch.setattr(celery_kit, "datetime", FakeDT)
+    p = dict(BASE["price"]); p["checked_at"] = "2026-12-12"
+    assert not any("미래" in e for e in celery_kit.validate(item(price=p)))  # UTC 12/11 21:45 = KST 12/12 06:45
