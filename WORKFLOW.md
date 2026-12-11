@@ -10,19 +10,20 @@
 ## 아이템 하나가 지나가는 길
 1. **피클** `items/YYYY-MM/{slug}.json` 제출 (다음 날 오전 7시까지)
 2. **GitHub 자동 검사** 출처 2개·PPL·협찬·추측·과장·방송 캡처를 검사. 빨간 X면 피클이 고친다
-3. **Claude 검토** `reviews/{slug}.md` 첫 줄에 승인 / 보완 / 보류
-4. **피클** 승인된 것만 `python kit/celery_kit.py items/.../{slug}.json --out out` 실행
-   - `search_index_entry.json` → 사이트 `search-index.json` 형식 그대로
-   - `site_entry.json` → 상세 페이지 내용 (PPL 줄 포함)
-   - `blog.md`, `threads.txt` → 첫 줄 제휴 고지 포함
-5. **피클** 사이트 반영·배포 후 `log/published.csv`에 한 줄 (게시 시각 포함, 오전 9시 마감)
+3. **Claude 검토** 매일 오전 7시 15분, `reviews/{slug}.md` 첫 줄에 승인 / 보완 / 보류
+4. **GitHub 자동 실행** 승인이 올라오면 바로
+   - 키트가 `out/{slug}/`에 게시용 결과를 만들어 커밋한다
+     (`search_index_entry.json` 사이트 검색 목록 형식 · `site_entry.json` 상세 페이지 · `blog.md` · `threads.txt`)
+   - 이슈 `[실행] {slug}`가 열린다 → 피클에게 GitHub 알림이 간다
+5. **피클** 열린 `[실행]` 이슈를 처리: 사이트 반영·배포 → 블로그·스레드 게시 → `log/published.csv`에 한 줄 → 이슈 닫기 (오전 9시 마감)
+   알림을 못 받는 환경이면 매일 오전 8시에 열린 `[실행]` 이슈를 확인한다
 6. **피클** 1일·7일 숫자를 `log/metrics.csv`에 기록
 7. **Claude** 주 1회 숫자를 읽고 판단·코칭 메모를 남긴다
 
 ## Claude가 저장소를 보는 방법
 - 이 저장소는 공개라 Claude가 언제든 읽는다. 테스트 기간에는 매일 오전 7시 15분에 새 제출을 확인한다.
-- Claude는 아직 쓰기 권한이 없다. 검토문은 운영자가 `reviews/`에 붙여 넣는다.
-  Claude GitHub 앱을 이 저장소에 설치하면 Claude가 직접 남긴다.
+- 검토문을 Claude가 직접 올리려면 Claude GitHub 앱이 이 저장소에 설치돼 있어야 한다.
+  설치 전에는 운영자가 Claude의 검토문을 `reviews/`에 붙여 넣는다 (그래도 4번 자동 실행은 똑같이 돈다).
 
 ## 커밋 메시지
 `[아이템] 셀럽 제품` · `[게시] slug` · `[숫자] 날짜` · `[수정] 내용`
