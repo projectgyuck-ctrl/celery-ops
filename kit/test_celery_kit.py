@@ -23,7 +23,7 @@ def test_requires_two_sources():
     errs = validate(item(sources=BASE["sources"][:1]))
     assert any("출처" in e for e in errs)
 
-@pytest.mark.parametrize("word", ["최저가", "역대급", "핫딜", "특가", "강추", "대박"])
+@pytest.mark.parametrize("word", ["최저가", "역대급", "핫딜", "특가", "강추", "대박", "찐템", "꿀템"])
 def test_blocks_hype_words(word):
     assert any("과장" in e for e in validate(item(description=f"{word} 그릇.")))
 
@@ -85,3 +85,12 @@ def test_draft_mode_stamps_blocking_reasons():
 
 def test_lead_time_hours():
     assert lead_time_hours("2026-12-11 23:10", "2026-12-12 08:40") == 9.5
+
+def test_quoting_hype_in_a_source_title_is_allowed():
+    srcs = [dict(BASE["sources"][0], title="내돈내산 찐템"), BASE["sources"][1]]
+    assert validate(item(sources=srcs)) == []
+
+def test_search_index_entry_matches_site_index_format():
+    e = build(item(brand_ko="예시"))["index_entry"]
+    assert e == {"u": "/item/sample-bowl/", "n": "예시 그릇", "b": "예시브랜드", "s": "예시브랜드 (예시)",
+                 "c": "홍길동", "k": "주방·실생활", "p": "25,000원", "i": "/products/sample-bowl.jpg"}

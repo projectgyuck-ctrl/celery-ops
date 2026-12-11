@@ -5,7 +5,7 @@ from datetime import datetime
 
 DISCLOSURE = "[제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요."
 SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."
-HYPE = ["최저가", "역대급", "핫딜", "특가", "강추", "대박", "무조건", "미친 가격"]
+HYPE = ["최저가", "역대급", "핫딜", "특가", "강추", "대박", "무조건", "미친 가격", "찐템", "꿀템", "인생템"]
 SPECULATION = ["것 같", "아마", "였을 거", "일 거", "추정", "듯해", "듯한"]
 PPL_LINE = {"협찬": "방송 협찬 제품", "비협찬": "협찬 아님 (확인됨)", "미확인": "확인 중"}
 REQUIRED = ["slug", "no", "category", "celeb", "show", "broadcast_date", "brand", "product", "description"]
@@ -72,7 +72,12 @@ def build(it, draft=False):
         f"{it['show']}에서 {it['celeb']} 님 집에 나온 {it['product']}.", it["description"], price,
         f"출처: {srcs[0] if srcs else '확인 필요'}", "여러분 집이라면 어디에 둘 것 같아요?",
         f"링크: /item/{it['slug']}/?src={subid('threads', it['slug'])}"]
-    out = {"site": site, "blog": "\n".join(blog), "threads": "\n".join(threads)}
+    p = it.get("price", {})
+    index_entry = {"u": f"/item/{it['slug']}/", "n": it["product"], "b": it["brand"],
+                   "s": f"{it['brand']} ({it['brand_ko']})" if it.get("brand_ko") else it["brand"],
+                   "c": it["celeb"], "k": it["category"], "p": p.get("checked_price") or p.get("list_price", ""),
+                   "i": f"/products/{it['slug']}.jpg"}
+    out = {"site": site, "index_entry": index_entry, "blog": "\n".join(blog), "threads": "\n".join(threads)}
     if errs:
         stamp = "[게시 불가 · 초안] " + " / ".join(errs)
         out["blog"] = stamp + "\n\n" + out["blog"]; out["threads"] = stamp + "\n\n" + out["threads"]; site["blocked"] = errs
@@ -90,5 +95,6 @@ if __name__ == "__main__":
         print("게시 불가:\n- " + "\n- ".join(errs)); sys.exit(1)
     o = build(it, draft=a.draft); d = pathlib.Path(a.out) / it["slug"]; d.mkdir(parents=True, exist_ok=True)
     (d / "site_entry.json").write_text(json.dumps(o["site"], ensure_ascii=False, indent=2), encoding="utf-8")
+    (d / "search_index_entry.json").write_text(json.dumps(o["index_entry"], ensure_ascii=False, indent=2), encoding="utf-8")
     (d / "blog.md").write_text(o["blog"], encoding="utf-8"); (d / "threads.txt").write_text(o["threads"], encoding="utf-8")
     print(("초안(게시 불가) " if errs else "게시 가능 ") + str(d))

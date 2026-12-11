@@ -8,10 +8,14 @@
 
 | 파일 | 용도 |
 |---|---|
+| `WORKFLOW.md` | 누가 무엇을, 아이템이 지나가는 길 (먼저 읽기) |
+| `BRAND.md` | 브랜드 기준과 사이트 점검 메모 |
+| `items/` · `reviews/` · `log/` | 피클 제출 · Claude 검토 · 게시와 숫자 기록 |
 | `pickle_handoff.md` | 피클 역할·마감·규칙·전달 양식 |
 | `runbook.md` | 방송 → 다음 날 9시 순서, 이번 주 감시 목록 |
 | `kit/template.json` | 아이템 1개 사실 확인 양식 |
 | `kit/celery_kit.py` | 양식 → 사이트 항목·블로그·스레드 글. 출처 2개 미만·PPL 미기재·협찬·추측·과장·방송 캡처면 차단 |
+| `kit/validate_items.py` | items/ 전체 검사 (GitHub이 올릴 때마다 자동 실행) |
 | `kit/audit_site.py` | 사이트 저장소 전체를 수록 규칙으로 점검 → CSV |
 | `audit/2026-12-11-items.csv` | 점검 결과: 212개 중 출처 부족 140개, PPL 표기 없음 212개 |
 | `tracker.xlsx` | 기록하면 걸린 시간·9시 마감·판단이 자동 계산 |
