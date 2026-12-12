@@ -1,12 +1,14 @@
 # 셀러리 오늘의 게시 · 2026-12-12 (토)
 
+이미지: A안 소장품 카드 (스레드·블로그에도 표지 카드 1장을 같이 붙이면 좋아요)
+
 오늘은 **보이러 두 편**입니다. 김나영과 공효진이 각자 다른 영상에서 같은 브랜드 온열 제품을 꺼냈어요.
 피클 후보 1위와 3위를 골랐습니다. 2위(크라운구스 슬리퍼)는 1위와 같은 영상이라 예비로 둡니다.
 
 | 순서 | 시간 | 아이템 | 이미지 |
 |---|---|---|---|
-| 1 | 20:00 | 김나영 · 보이러 풋워머 | `ig_1a.png` → `ig_1b.png` |
-| 2 | 22:00 | 공효진 · 보이러 전기 방석 | `ig_2a.png` → `ig_2b.png` |
+| 1 | 20:00 | 김나영 · 보이러 풋워머 | `a1_cover.png` → `a1_record.png` |
+| 2 | 22:00 | 공효진 · 보이러 전기 방석 | `a2_cover.png` → `a2_record.png` → `a2_pair.png` |
 
 채널별 링크 (어디서 들어왔는지 구분하는 꼬리표가 붙어 있어요)
 - 1번 스레드: https://celeryzip.com/item/nayeong-beurer-footwarmer/?utm_source=threads&utm_medium=social&utm_campaign=nayeong-beurer-footwarmer
@@ -38,7 +40,7 @@
 기록 전체 → https://celeryzip.com/item/nayeong-beurer-footwarmer/?utm_source=threads&utm_medium=social&utm_campaign=nayeong-beurer-footwarmer
 ```
 
-### 인스타그램 (이미지 2장: ig_1a → ig_1b)
+### 인스타그램 (이미지 2장: a1_cover → a1_record)
 ```
 [제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요.
 
@@ -123,7 +125,7 @@
 기록 → https://celeryzip.com/item/hyojin-beurer-hk41/?utm_source=threads&utm_medium=social&utm_campaign=hyojin-beurer-hk41
 ```
 
-### 인스타그램 (이미지 2장: ig_2a → ig_2b)
+### 인스타그램 (이미지 3장: a2_cover → a2_record → a2_pair)
 ```
 [제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요.
 
