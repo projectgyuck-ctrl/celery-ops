@@ -1,0 +1,27 @@
+{
+  "date": "YYYY-MM-DD",
+  "picks": [
+    {
+      "rank": 1,
+      "slug": "items/ 폴더의 아이템 슬러그와 똑같이",
+      "site_url": "https://celeryzip.com/item/{slug}/",
+      "traffic": {
+        "metric": "사이트 방문 / 네이버 검색 추이 / 기사 수 / 품절 공지 중 무엇으로 쟀는지",
+        "value": "숫자 그대로 (예: 1,240회, 전주 대비 2.1배)",
+        "period": "언제부터 언제까지 (예: 최근 24시간)",
+        "measured_at": "YYYY-MM-DD",
+        "source": "어디서 쟀는지 (예: Cloudflare Web Analytics, 네이버 데이터랩)"
+      },
+      "why_now": "지금 사람들이 찾는 이유 한 줄. 사실만 (예: 12월 11일 방송 다음 날 브랜드명 검색이 늘었다)",
+      "quote": {
+        "text": "셀럽 본인이 이 제품에 대해 한 말 그대로. 없으면 빈칸",
+        "source_url": "말한 영상·기사 주소",
+        "timestamp": "영상 시각(12:34) 또는 기사 날짜"
+      },
+      "brand_facts": [
+        {"fact": "브랜드가 왜 남았는지 보여 주는 사실 한 줄 (창립 연도, 시작한 곳, 만드는 방식 등)", "source_url": "브랜드 공식 소개·기사 주소"}
+      ],
+      "image": {"url": "제품 이미지 주소", "source": "브랜드 공식 / 직접 촬영"}
+    }
+  ]
+}
