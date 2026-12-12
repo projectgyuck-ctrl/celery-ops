@@ -1,0 +1,45 @@
+{
+  "slug": "hyojin-beurer-hk41",
+  "no": 228,
+  "category": "캠핑·레저",
+  "celeb": "공효진",
+  "show": "유튜브 천개미이천희",
+  "episode": "이천희의 왔텐트 ep.02",
+  "broadcast_date": "2025-12-04",
+  "brand": "Beurer (보이러)",
+  "brand_ko": "보이러",
+  "product": "보이러 전기 방석 (HK Comfort, 33×44cm)",
+  "price": {
+    "list_price": "",
+    "checked_price": "44,990원",
+    "checked_at": "2026-12-12",
+    "store": "코스트코",
+    "status": "",
+    "price_note": "코스트코 코리아 2026-12-12 확인가 44,990원(배송비 포함), 12.7~12.13 웰니스딜 행사 표기. 쿠팡 86,200원(2026-12-09 확인), 보이러 공식몰 정가 75,650원대. 상품 고시 기준 220~240V·100W·33×44cm·제조자 Beurer Hungaria Kft.·수입자 보이러코리아·원산지 헝가리."
+  },
+  "description": "공효진이 겨울 캠핑 장비를 하나씩 꺼내다 세탁이 되는 전기 온열 제품을 들어 '얘도예요. 보이로'라고 말한 장면. 촬영장에서 앉아 있을 때 쓴다고 설명했습니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 천개미이천희",
+      "date": "2025-12-04",
+      "title": "공효진의 캠핑 장비 소개! ⭐️효진은 그렇게 피카츄가 되.⭐️ [이천희의 왔텐트 ep.02]",
+      "url": "https://www.youtube.com/watch?v=UdShK2m-6nA",
+      "evidence": "본편에서 '집에서 이것도 워셔블인데 얘도예요. 보위로', '이제 현장에서 촬영장에 앉아 있을 때'라고 말하는 대목(설명란에 제품 목록·시각 표기 없음). 설명란에 유료광고 표기 없음(2026-12-12 확인)."
+    },
+    {
+      "outlet": "코스트코 코리아",
+      "date": "2026-12-12",
+      "title": "보이러 전기 방석 (Beurer Heat Pad)",
+      "url": "https://www.costco.co.kr/Appliances/Seasonal-Appliances/Electric-MatsBlanket/Beurer-Heat-Pad/p/687703",
+      "evidence": "판매금액 44,990원(배송비 포함), '12.7 - 12.13 Wellness Deals' 표기. 스펙 표에 품명 보이러 전기 방석, 220-240V·50-60Hz·100W, 33×44cm, 그레이·라이트그레이, 구성 히팅패드 1·컨트롤러 1, 제조자 Beurer Hungaria Kft.·수입자 보이러코리아·제조국 헝가리, 세탁 시 컨트롤러 제거."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "공효진이 본인 캠핑 장비로 소개했고, 영상 설명란에 유료광고 표기가 없습니다(2026-12-12 확인). 영상 안 협찬 자막 단위 확인은 하지 않았습니다.",
+  "image_source": "브랜드 공식",
+  "image_note": "보이러 제품 컷. 방송·유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "코스트코", "url": "https://www.costco.co.kr/Appliances/Seasonal-Appliances/Electric-MatsBlanket/Beurer-Heat-Pad/p/687703", "affiliate": false},
+    {"label": "보이러 공식 홈페이지", "url": "https://beurer.kr/93", "affiliate": false}
+  ]
+}
