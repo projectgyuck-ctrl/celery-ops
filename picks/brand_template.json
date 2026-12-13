@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "brand": "Louis Poulsen",
+  "brand_ko": "루이스 폴센",
+  "brand_facts": [
+    {"fact": "창립 연도와 창립자, 처음 한 일", "source_url": "https://브랜드 공식 연혁 페이지"},
+    {"fact": "첫 제품 또는 브랜드를 만든 물건", "source_url": "https://"},
+    {"fact": "바꾸지 않고 지켜 온 원칙이나 만드는 방식", "source_url": "https://"}
+  ],
+  "scenes": [
+    {
+      "celeb": "정재형",
+      "item": "PH 5 펜던트 램프",
+      "site_url": "https://celeryzip.com/item/...",
+      "scene": "어디에 두고 어떻게 쓰는지 (출처에 있는 그대로)",
+      "quote": {"text": "그 사람이 한 말 (없으면 빈칸)", "timestamp": "영상이면 분:초", "source_url": "https://"},
+      "source_url": "https://기사 또는 영상",
+      "paid_label": "유료광고 표기 없음"
+    }
+  ],
+  "search_volume": {"value": "월 11,500", "source": "키워드마스터", "measured_at": "2026-12-13"}
+}
