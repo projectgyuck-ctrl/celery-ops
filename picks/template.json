@@ -12,6 +12,27 @@
         "measured_at": "YYYY-MM-DD",
         "source": "어디서 쟀는지 (예: Cloudflare Web Analytics, 네이버 데이터랩)"
       },
+      "site_visits": {
+        "metric": "Cloudflare Web Analytics 페이지뷰·방문 (봇 제외)",
+        "item_path": "/item/{slug}/",
+        "item_page_views": "이 항목 상세 페이지뷰 (예: 4회, 0회 — 조회 결과 없음)",
+        "site_page_views": "사이트 전체 페이지뷰 (같은 기간)",
+        "site_visits": "사이트 전체 방문 (같은 기간)",
+        "period": "언제부터 언제까지 (예: 최근 72시간)",
+        "measured_at": "YYYY-MM-DD",
+        "source": "Cloudflare Web Analytics — 사이트 태그·필터"
+      },
+      "naver_trend": {
+        "metric": "네이버 데이터랩 검색어트렌드 상대 지수 (기간 내 최다=100)",
+        "topic": "주제어",
+        "sub_keywords": ["하위 검색어"],
+        "avg": "기간 일평균",
+        "peak": "최고값 (날짜)",
+        "latest": "최근값 (날짜)",
+        "period": "YYYY-MM-DD ~ YYYY-MM-DD",
+        "measured_at": "YYYY-MM-DD",
+        "source": "데이터랩 결과 주소 (다운로드한 일별 원자료)"
+      },
       "why_now": "지금 사람들이 찾는 이유 한 줄. 사실만 (예: 12월 11일 방송 다음 날 브랜드명 검색이 늘었다)",
       "quote": {
         "text": "셀럽 본인이 이 제품에 대해 한 말 그대로. 없으면 빈칸",
