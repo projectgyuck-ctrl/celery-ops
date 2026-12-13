@@ -55,9 +55,9 @@ def test_site_entry_matches_site_format():
     s = build(item())["site"]
     assert s["header"] == "No. 300 · 주방·실생활 · 홍길동 리빙템 기록"
     assert s["brand_line"] == "예시브랜드 · 나 혼자 산다 700회"
-    assert "price_line" not in s and "notice" not in s
+    assert s["price_line"] == "정가 29,000원 · 확인가 25,000원 (쿠팡, 2026-12-09 확인가 기준)"  # 사이트는 그대로
+    assert s["notice"] == SITE_NOTICE
     assert s["sources"][0] == "A일보(2026.12.9) — 기사1"
-    assert s["disclosure"] == DISCLOSURE
     assert s["ppl_line"] == "PPL(협찬) 여부: 확인 중"
 
 def test_ppl_line_variants():

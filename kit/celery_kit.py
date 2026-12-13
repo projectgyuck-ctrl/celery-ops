@@ -5,7 +5,7 @@ from datetime import datetime, date
 from zoneinfo import ZoneInfo
 
 DISCLOSURE = "[제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요."
-SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."  # 내부 기록용. 게시물·사이트 화면에는 쓰지 않는다
+SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."  # 사이트 전용. 블로그·SNS 글에는 쓰지 않는다
 # 게시물(블로그·스레드·인스타·카드)과 사이트 화면에 쓰면 안 되는 판매 문구
 SALES = ["할인", "특가", "세일", "쿠폰", "행사가", "최저", "판매가", "확인가", "정가"]
 PRICE_RE = re.compile(r"\d[\d,]*\s*(원|만\s*원)")
@@ -83,8 +83,9 @@ def build(it, draft=False):
             "brand_line": f"{it['brand']} · {it['show']}{ep}", "product": it["product"],
             "description": it["description"], "ppl_line": ppl,
             "source_label": "등장 출처", "sources": srcs,
-            # 가치 우선(2026-12-13): 가격·판매 문구는 보여 주지 않는다. 판매처 링크는 맨 아래에 조용히, 제휴 고지와 함께.
-            "links": links("site"), "disclosure": DISCLOSURE if affiliate else ""}
+            # 사이트는 지금 형식 그대로 둔다 (2026-12-13 운영자 결정). 가격을 빼는 건 블로그·SNS 글에만.
+            "price_line": _price_line(it.get("price", {})), "notice": SITE_NOTICE,
+            "links": links("site")}
     title = f"{it['celeb']}의 {it['product']} | {it['brand']} 기록"
     blog = ([DISCLOSURE, ""] if affiliate else []) + [
         f"# {title}", "", "## 나온 장면", it["description"], f"({it['show']}{ep}, {_dot(it['broadcast_date'])})", "",
