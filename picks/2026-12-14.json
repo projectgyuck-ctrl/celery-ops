@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "picks": [
+    {
+      "rank": 1,
+      "slug": "youngja-comandante",
+      "site_url": "https://celeryzip.com/item/youngja-comandante/",
+      "traffic": {
+        "metric": "유튜브 원본 영상 누적 조회수 (YouTube 영상 페이지 HTML의 viewCount 값)",
+        "value": "1,842,635회",
+        "period": "2024-06-29 영상 게시 ~ 2026-12-14 08:10 측정",
+        "measured_at": "2026-12-14",
+        "source": "YouTube MBC 엠뚜루마뚜루 '전지적 참견 시점 305회' — https://www.youtube.com/watch?v=iHvTV3oLmKc"
+      },
+      "rank_basis": "어제 올린 3건(youngja-levenhof·hwajung-daiso·yoonjung-rabbit-cloudy-plate)과 겹치지 않는 항목 가운데 유튜브 원본 조회수가 가장 높습니다. 같은 영상에 나온 이영자 주방 물건 3종 중 주전자(어제 1순위)를 빼고, 오늘 확인한 판매가가 379,500원대인 핸드밀을 골랐습니다. 오늘 확인한 후보별 유튜브 조회수는 코만단테 1,842,635회, 김숙 포켓베드 전기매트 1,640,848회, 최화정 몬스터겔 밀대 706,398회, 공효진 보이러 전기방석 27만 회대(표시값)입니다. 최화정 냄비·에그팬 영상(129만 회대)은 영상에 '유료 프로모션 포함' 표기가 있어 비협찬 원칙에 맞지 않아 후보에서 뺐습니다."
+      ,
+      "why_now": "2024년 6월 29일 전지적 참견 시점에 나온 이영자 집 아침 풍경의 핸드밀이고, 12월 14일 이 영상의 누적 조회수가 1,842,635회입니다.",
+      "quote": {
+        "text": "",
+        "source_url": "",
+        "timestamp": ""
+      },
+      "brand_facts": [
+        {"fact": "코만단테 C40 MK4는 분쇄날을 포함한 제품을 100% 독일에서 만들고, 클릭 단위로 분쇄도를 맞추는 구조입니다.", "source_url": "https://kaffeegold.de/kaufen/muehlen/comandante-muehlen/comandante-c40-mk4-nitro-blade/"},
+        {"fact": "독일 판매처 표시가는 215~249유로대이고, 무게는 1.11kg입니다.", "source_url": "https://www.aromatico.de/de/p/comandante-c40-mk4-nitro"}
+      ],
+      "image": {
+        "url": "https://celeryzip.com/products/youngja-comandante.jpg",
+        "source": "브랜드 공식"
+      }
+    },
+    {
+      "rank": 2,
+      "slug": "sook-pocketbed-mat",
+      "site_url": "https://celeryzip.com/item/sook-pocketbed-mat/",
+      "traffic": {
+        "metric": "유튜브 원본 영상 누적 조회수 (YouTube 영상 페이지 HTML의 viewCount 값)",
+        "value": "1,640,848회",
+        "period": "2022-10-24 영상 게시 ~ 2026-12-14 07:52 측정",
+        "measured_at": "2026-12-14",
+        "source": "YouTube 김숙티비 '해외여행 30년차 김숙의 짬에서 나오는 여행 필수템 추천' — https://www.youtube.com/watch?v=6RFVyBFmtBo"
+      },
+      "rank_basis": "어제 올린 3건과 겹치지 않고, 오늘 확인한 후보 가운데 유튜브 조회수가 두 번째로 높습니다(1,640,848회). 셀럽·영상이 1순위와 겹치지 않고 김숙 단독 영상이며, 겨울 해외여행 준비 시즌에 맞는 1인용 전기매트라 2순위로 두었습니다.",
+      "why_now": "2022년 10월 24일 김숙티비 여행 필수템 영상에서 김숙이 직접 꺼내 소개한 1인용 미니 전기장판이고, 12월 14일 이 영상의 누적 조회수가 1,640,848회입니다.",
+      "quote": {
+        "text": "",
+        "source_url": "",
+        "timestamp": ""
+      },
+      "brand_facts": [
+        {"fact": "포켓베드는 (주)사람을위한디자인이 만드는 여행용 온열매트 구랜드로, 공식몰에 세계공용 프리볼트 여행용 온열매트를 79,800원에 표시하고 USB·시거잰·텐트형 라인을 함께 냅니다.", "source_url": "https://thepocketlife.com/home"},
+        {"fact": "헤럴드POP은 김숙이 공개한 여행 짐 목록에 전기 장판을 꼽아 보도했습니다.", "source_url": "https://news.nate.com/view/20221024n38594"}
+      ],
+      "image": {
+        "url": "https://celeryzip.com/products/sook-pocketbed-mat.jpg",
+        "source": "브랜드 공식"
+      }
+    },
+    {
+      "rank": 3,
+      "slug": "hwajung-monstergel",
+      "site_url": "https://celeryzip.com/item/hwajung-monstergel/",
+      "traffic": {
+        "metric": "유튜브 원본 영상 누적 조회수 (YouTube 영상 페이지 HTML의 viewCount 값)",
+        "value": "706,398회",
+        "period": "2024-12-20 영상 게시 ~ 2026-12-14 08:20 측정",
+        "measured_at": "2026-12-14",
+        "source": "YouTube '안녕하세요 최화정이에요' 77평 아파트 청소 편 — https://www.youtube.com/watch?v=VFwIdl50ifA"
+      },
+      "rank_basis": "오늘 확인한 후보 가운데 유튜브 조회수가 세 번째로 높습니다(706,398회). 1·2순위가 이영자·김숙 영상이고 이 항목은 최화정 본인 채널의 집 청소 장면이라 셀럽과 영상이 겹치지 않습니다.",
+      "why_now": "2024년 12월 20일 최화정 유튜브에서 77평 아파트를 한 번에 닦는 장면에 나온 자석 밀대이고, 12월 14일 이 영상의 누적 조회수가 706,398회입니다.",
+      "quote": {
+        "text": "",
+        "source_url": "",
+        "timestamp": ""
+      },
+      "brand_facts": [
+        {"fact": "몬스터겔을 운영하는 (주)마르스랩스는 청소포 브랜드로 자석 밀대 세트를 판매하고, 공식몰 기준 밀대헤드 25.5×11.5cm·밀대 길이 78~120cm·리필 청소포 25.5×23cm입니다.", "source_url": "https://monstergel.co.kr/product/detail.html?product_no=245"},
+        {"fact": "마켓컬리는 자석밀대 + 괴물 워터포 리필 6매 단품을 31,990원(정가 43,200원)에 표시하고 판매자는 (주)마르스랩스입니다.", "source_url": "https://www.kurly.com/goods/1001793553"}
+      ],
+      "image": {
+        "url": "https://celeryzip.com/products/hwajung-monstergel.jpg",
+        "source": "브랜드 공식"
+      }
+    }
+  ]
+}
