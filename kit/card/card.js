@@ -54,6 +54,8 @@ td.v.s{font-size:28px;font-family:'Noto Sans CJK KR',sans-serif;font-weight:400;
 .tape{position:absolute;width:92px;height:28px;background:rgba(244,154,193,.55);mix-blend-mode:multiply}
 .t1{top:-12px;left:-18px;transform:rotate(-24deg)}.t2{bottom:-12px;right:-18px;transform:rotate(-24deg)}
 .attl{font-size:19px;letter-spacing:2px;line-height:1.7;opacity:.75;align-self:flex-end;margin-bottom:8px}
+.story{font-family:'Noto Serif CJK KR',serif;font-weight:500;font-size:35px;line-height:1.66;letter-spacing:-.3px;padding:26px 0 22px;border-top:2px solid #284734}
+.meta{font-size:19px;letter-spacing:1px;line-height:1.6;opacity:.72;padding:12px 0 16px;border-top:1.5px dashed rgba(40,71,52,.45)}
 .title{font-family:'Noto Serif CJK KR',serif;font-weight:600;font-size:56px;line-height:1.36;letter-spacing:-1px;margin-top:40px}
 `;
 const header = s => `<div class="head"><div class="arch mono">CELERY ARCHIVE<small>${esc(s.headSub||'셀럽 리빙 아카이브')}</small></div><div class="no serif">${s.no?`<span>No.</span>${esc(s.no)}`:''}</div></div>`;
@@ -69,6 +71,10 @@ const render = {
   record: s => wrap(`${header(s)}
     <div class="${s.quote?'quote':'title'}">${s.quote||s.title}</div><div class="qsrc mono">${esc(s.qsrc||'')}</div>
     <div class="att"><div class="photo"><img src="${b64(s.img)}"><i class="tape t1"></i><i class="tape t2"></i></div><div class="attl mono">첨부 · fig. 1<br>No. ${esc(s.no)}</div></div>${rows(s.rows, true)}<div style="height:18px"></div>${foot}`),
+  story: s => wrap(`${header(s)}
+    <div class="quote">${s.quote}</div><div class="qsrc mono">${esc(s.qsrc||'')}</div>
+    <div class="att"><div class="photo"><img src="${b64(s.img)}" style="max-width:${s.photoW||380}px;max-height:${s.photoH||230}px"><i class="tape t1"></i><i class="tape t2"></i></div><div class="attl mono">첨부 · fig. 1<br>No. ${esc(s.no)}</div></div>
+    <div class="story">${s.story}</div><div class="meta mono">${esc(s.meta||'')}</div>${foot}`),
   pair: s => wrap(`${header(s)}<div class="title" style="font-size:50px;margin-top:34px">${s.title}</div>
     <div class="pair">${s.cells.map(c=>`<div class="cell"><img src="${b64(c.img)}"><div class="lab mono"><b>${esc(c.name)}</b>${esc(c.sub)}</div><div class="fig mono" style="left:14px;bottom:12px;font-size:18px">${esc(c.fig)}</div></div>`).join('')}</div>${foot}`),
 };
