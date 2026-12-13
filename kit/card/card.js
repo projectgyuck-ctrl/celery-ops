@@ -60,7 +60,7 @@ td.v.s{font-size:28px;font-family:'Noto Sans CJK KR',sans-serif;font-weight:400;
 `;
 const header = s => `<div class="head"><div class="arch mono">CELERY ARCHIVE<small>${esc(s.headSub||'셀럽 리빙 아카이브')}</small></div><div class="no serif">${s.no?`<span>No.</span>${esc(s.no)}`:''}</div></div>`;
 const rows = (r, small) => `<table>${r.map(([k,e,v,sm])=>`<tr><td class="k mono">${esc(k)}<em>${esc(e)}</em></td><td class="v${sm||small?' s':''}">${v}</td></tr>`).join('')}</table>`;
-const foot = `<div class="foot"><span class="serif">그 사람은 왜 이걸 골랐을까?</span><span class="mono">celeryzip.com</span></div>`;
+const foot = `<div class="foot"><span class="serif">이 사람은 왜 이 물건을 쓸까?</span><span class="mono">celeryzip.com</span></div>`;
 const wrap = inner => `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="paper"></div><div class="vig"></div><div class="frame">${inner}</div></body></html>`;
 const render = {
   cover: s => wrap(`${header(s)}

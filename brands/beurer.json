@@ -1,0 +1,11 @@
+{
+  "slug": "beurer",
+  "name": "Beurer",
+  "name_ko": "보이러",
+  "feeling": "보이러가 파는 것은 온기다. 정확히는, 식지 않는 온기다.",
+  "founded": {"year": 1919, "place": "독일 울름"},
+  "story": "1919년 독일 울름에서 카테 보이러와 오이겐 보이러 부부가 시작했다. 처음 만든 물건은 전기 방석이었다. 그 시절 겨울밤을 데우던 것은 뜨거운 물주머니였고, 물은 식으면 다시 데워 채워야 했다. 보이러의 방석은 식지 않았다. 회사는 지금도 가족이 이어서 운영한다.",
+  "records": ["nayeong-beurer-footwarmer", "hyojin-beurer-hk41"],
+  "sources": [{"label": "보이러 회사 연혁", "url": "https://beurer.com/global/company/history.php"}],
+  "updated": "2026-12-13"
+}
