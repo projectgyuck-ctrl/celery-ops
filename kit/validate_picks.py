@@ -6,7 +6,7 @@ import json, sys, pathlib
 from datetime import datetime
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from celery_kit import validate, HYPE, SPECULATION
+from celery_kit import validate, HYPE, SPECULATION, sales_words
 
 MIN_PICKS = 2
 SITE_PREFIX = "https://celeryzip.com/item/"
@@ -41,12 +41,14 @@ def validate_pick(p, items, today):
         errs.append("why_now 빈칸: 지금 사람들이 찾는 이유 한 줄 (사실만)")
     errs += [f"과장 표현 금지(why_now): '{w}'" for w in HYPE if w in why]
     errs += [f"추측 표현 금지(why_now): '{w}'" for w in SPECULATION if w in why]
+    errs += [f"판매·가격 이야기 금지(why_now): '{w}' — 지금 찾는 이유는 방송·검색·등장 사실로" for w in sales_words(why)]
     q = p.get("quote", {})
     if q.get("text", "").strip() and not (q.get("source_url", "").strip() and q.get("timestamp", "").strip()):
         errs.append("셀럽 본인 말(quote)에는 source_url과 timestamp(영상 시각 또는 기사 날짜)가 있어야 함")
     for f in p.get("brand_facts", []):
         if f.get("fact", "").strip() and not f.get("source_url", "").strip():
             errs.append(f"브랜드 사실에 출처 없음: {f['fact']}")
+        errs += [f"판매·가격 이야기 금지(brand_facts): '{w}' — 브랜드 역사·만드는 방식·디자이너로" for w in sales_words(f.get("fact", ""))]
     img = p.get("image", {})
     if img.get("source") == "방송 캡처":
         errs.append("방송 캡처 이미지는 쓸 수 없음 (브랜드 공식·직접 촬영만)")

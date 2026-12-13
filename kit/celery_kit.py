@@ -1,11 +1,20 @@
 """셀러리 화제템 키트: 사실 확인 양식(JSON) 하나로 사이트 항목·블로그 글·스레드 글을 만든다.
 규칙을 어기면 게시용 결과를 만들지 않는다.  사용법: python celery_kit.py item.json [--draft] [--out DIR]"""
-import json, sys, pathlib, argparse
+import json, sys, pathlib, argparse, re
 from datetime import datetime, date
 from zoneinfo import ZoneInfo
 
 DISCLOSURE = "[제휴 링크 포함] 이 글의 링크로 구매하면 셀러리가 수수료를 받을 수 있어요."
-SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."
+SITE_NOTICE = "가격·재고는 항목별 확인 시점 기준 · 쿠폰·옵션·배송비에 따라 달라질 수 있습니다."  # 내부 기록용. 게시물·사이트 화면에는 쓰지 않는다
+# 게시물(블로그·스레드·인스타·카드)과 사이트 화면에 쓰면 안 되는 판매 문구
+SALES = ["할인", "특가", "세일", "쿠폰", "행사가", "최저", "판매가", "확인가", "정가"]
+PRICE_RE = re.compile(r"\d[\d,]*\s*(원|만\s*원)")
+
+def sales_words(text):
+    found = [w for w in SALES if w in text]
+    if PRICE_RE.search(text):
+        found.append("가격 숫자")
+    return found
 HYPE = ["최저가", "역대급", "핫딜", "특가", "강추", "대박", "무조건", "미친 가격", "찐템", "꿀템", "인생템"]
 SPECULATION = ["것 같", "아마", "였을 거", "일 거", "추정", "듯해", "듯한"]
 PPL_LINE = {"협찬": "방송 협찬 제품", "비협찬": "협찬 아님 (확인됨)", "미확인": "확인 중"}
@@ -67,25 +76,25 @@ def build(it, draft=False):
     ep = f" {it['episode']}" if it.get("episode") else ""
     srcs = [f"{s['outlet']}({_dot(s['date'])}) — {s['title']}" for s in it.get("sources", [])]
     ppl = f"PPL(협찬) 여부: {PPL_LINE.get(it.get('ppl'), '확인 필요')}"
-    price = _price_line(it.get("price", {}))
     def links(ch):
         return [dict(l, subid=subid(ch, it["slug"])) for l in it.get("links", [])]
     site = {"slug": it["slug"], "url": f"/item/{it['slug']}/",
             "header": f"No. {it['no']} · {it['category']} · {it['celeb']} 리빙템 기록",
             "brand_line": f"{it['brand']} · {it['show']}{ep}", "product": it["product"],
-            "price_line": price, "description": it["description"], "ppl_line": ppl,
-            "source_label": "등장 출처", "sources": srcs, "links": links("site"), "notice": SITE_NOTICE}
-    title = f"{it['show']} {it['celeb']} {it['product']} 정보 | {it['brand']} 가격·출처"
+            "description": it["description"], "ppl_line": ppl,
+            "source_label": "등장 출처", "sources": srcs,
+            # 가치 우선(2026-12-13): 가격·판매 문구는 보여 주지 않는다. 판매처 링크는 맨 아래에 조용히, 제휴 고지와 함께.
+            "links": links("site"), "disclosure": DISCLOSURE if affiliate else ""}
+    title = f"{it['celeb']}의 {it['product']} | {it['brand']} 기록"
     blog = ([DISCLOSURE, ""] if affiliate else []) + [
-        f"# {title}", "", "## 방송에 나온 장면", it["description"], f"({it['show']}{ep}, {it['broadcast_date']} 방송)", "",
-        "## 제품 정보", f"- 브랜드: {it['brand']}", f"- 제품명: {it['product']}", f"- 가격: {price}", f"- {ppl}", "",
+        f"# {title}", "", "## 나온 장면", it["description"], f"({it['show']}{ep}, {_dot(it['broadcast_date'])})", "",
+        "## 기록 카드", f"- 브랜드: {it['brand']}", f"- 제품명: {it['product']}", f"- {ppl}", "",
         "## 출처", *[f"- {s} {src['url']}" for s, src in zip(srcs, it.get("sources", []))], "",
-        "## 구매 링크", *[f"- {l['label']}: {l['url']} (추적 ID {l['subid']})" for l in links("blog")], "",
-        f"셀러리 아카이브에서 더 보기: /item/{it['slug']}/", "", SITE_NOTICE]
+        f"셀러리 기록 전체: /item/{it['slug']}/?src={subid('blog', it['slug'])}"]
     threads = ([DISCLOSURE] if affiliate else []) + [
-        f"{it['show']}에서 {it['celeb']} 님 집에 나온 {it['product']}.", it["description"], price,
-        f"출처: {srcs[0] if srcs else '확인 필요'}", "여러분 집이라면 어디에 둘 것 같아요?",
-        f"링크: /item/{it['slug']}/?src={subid('threads', it['slug'])}"]
+        f"{it['celeb']}의 {it['product']} ({it['brand']}).", it["description"],
+        f"출처: {srcs[0] if srcs else '확인 필요'}",
+        f"기록: /item/{it['slug']}/?src={subid('threads', it['slug'])}"]
     p = it.get("price", {})
     index_entry = {"u": f"/item/{it['slug']}/", "n": it["product"], "b": it["brand"],
                    "s": f"{it['brand']} ({it['brand_ko']})" if it.get("brand_ko") else it["brand"],

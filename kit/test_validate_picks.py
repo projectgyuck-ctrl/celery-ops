@@ -81,3 +81,14 @@ def test_day_with_two_valid_picks_passes(tmp_path):
     day = tmp_path / "2026-12-12.json"
     day.write_text(json.dumps({"date": "2026-12-12", "picks": [PICK, second]}, ensure_ascii=False), encoding="utf-8")
     assert check_day(day, tmp_path / "items", TODAY) == []
+
+
+def test_why_now_cannot_talk_about_price_or_sales():
+    errs = validate_pick(pick(why_now="공식몰이 12월 12일 75,650원에 팔고 있다."), items_with("sample-bowl"), TODAY)
+    assert any("판매·가격" in e for e in errs)
+    errs = validate_pick(pick(why_now="정가에서 50% 할인된 가격에 팔린다."), items_with("sample-bowl"), TODAY)
+    assert any("판매·가격" in e for e in errs)
+
+def test_brand_facts_are_about_the_brand_not_the_shop():
+    p = pick(brand_facts=[{"fact": "마켓컬리에서 97,000원에 판매한다.", "source_url": "https://x.example"}])
+    assert any("brand_facts" in e for e in validate_pick(p, items_with("sample-bowl"), TODAY))

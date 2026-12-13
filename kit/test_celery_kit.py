@@ -55,9 +55,9 @@ def test_site_entry_matches_site_format():
     s = build(item())["site"]
     assert s["header"] == "No. 300 · 주방·실생활 · 홍길동 리빙템 기록"
     assert s["brand_line"] == "예시브랜드 · 나 혼자 산다 700회"
-    assert s["price_line"] == "정가 29,000원 · 확인가 25,000원 (쿠팡, 2026-12-09 확인가 기준)"
+    assert "price_line" not in s and "notice" not in s
     assert s["sources"][0] == "A일보(2026.12.9) — 기사1"
-    assert s["notice"] == SITE_NOTICE
+    assert s["disclosure"] == DISCLOSURE
     assert s["ppl_line"] == "PPL(협찬) 여부: 확인 중"
 
 def test_ppl_line_variants():
@@ -115,3 +115,17 @@ def test_default_today_uses_korean_date(monkeypatch):
     monkeypatch.setattr(celery_kit, "datetime", FakeDT)
     p = dict(BASE["price"]); p["checked_at"] = "2026-12-12"
     assert not any("미래" in e for e in celery_kit.validate(item(price=p)))  # UTC 12/11 21:45 = KST 12/12 06:45
+
+
+def test_posts_carry_no_price_or_sales_words():
+    from celery_kit import sales_words
+    out = build(item())
+    for text in (out["blog"], out["threads"]):
+        assert "25,000원" not in text and "29,000원" not in text
+        assert sales_words(text) == []
+
+def test_sales_words_catch_prices_and_discount_talk():
+    from celery_kit import sales_words
+    assert sales_words("공식몰이 75,650원에 팔고 있다") == ["가격 숫자"]
+    assert "할인" in sales_words("50% 할인 중")
+    assert sales_words("1919년 독일 울름에서 시작했다") == []
