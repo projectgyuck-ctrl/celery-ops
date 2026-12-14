@@ -73,10 +73,10 @@ const render = {
     <div class="att"><div class="photo"><img src="${b64(s.img)}"><i class="tape t1"></i><i class="tape t2"></i></div><div class="attl mono">첨부 · fig. 1<br>No. ${esc(s.no)}</div></div>${rows(s.rows, true)}<div style="height:18px"></div>${foot}`),
   story: s => wrap(`${header(s)}
     <div class="quote">${s.quote}</div><div class="qsrc mono">${esc(s.qsrc||'')}</div>
-    <div class="att"><div class="photo"><img src="${b64(s.img)}" style="max-width:${s.photoW||380}px;max-height:${s.photoH||230}px"><i class="tape t1"></i><i class="tape t2"></i></div><div class="attl mono">첨부 · fig. 1<br>No. ${esc(s.no)}</div></div>
+    <div class="att"><div class="photo"><img src="${b64(s.img)}" style="max-width:${s.photoW||380}px;max-height:${s.photoH||230}px"><i class="tape t1"></i><i class="tape t2"></i></div><div class="attl mono">첨부 · fig. 1${s.no?`<br>No. ${esc(s.no)}`:''}</div></div>
     <div class="story">${s.story}</div><div class="meta mono">${esc(s.meta||'')}</div>${foot}`),
   pair: s => wrap(`${header(s)}<div class="title" style="font-size:50px;margin-top:34px">${s.title}</div>
-    <div class="pair">${s.cells.map(c=>`<div class="cell"><img src="${b64(c.img)}"><div class="lab mono"><b>${esc(c.name)}</b>${esc(c.sub)}</div><div class="fig mono" style="left:14px;bottom:12px;font-size:18px">${esc(c.fig)}</div></div>`).join('')}</div>${foot}`),
+    <div class="pair" style="grid-template-columns:repeat(${s.cells.length},1fr)">${s.cells.map(c=>`<div class="cell"><img src="${b64(c.img)}" style="${c.imgH?`max-height:${c.imgH}px;`:''}${c.imgW?`max-width:${c.imgW}px;`:''}"><div class="lab mono"><b>${esc(c.name)}</b>${esc(c.sub)}</div><div class="fig mono" style="left:14px;bottom:12px;font-size:18px">${esc(c.fig)}</div></div>`).join('')}</div>${foot}`),
 };
 (async () => {
   const br = await chromium.launch();
