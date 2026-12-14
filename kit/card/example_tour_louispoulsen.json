@@ -3,10 +3,20 @@
   "type": "cover",
   "file": "lp_t01_cover.png",
   "page": "01 / 07",
-  "img": "cut/jungjaehyung-ph5-pendant_cut.png",
-  "imgW": 680,
-  "imgH": 600,
-  "title": "세 집, 같은 빛",
+  "scene": {
+   "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+   "anchor": "hang",
+   "imgH": 230,
+   "gap": 120,
+   "tableTop": 200,
+   "tableW": 760,
+   "wood": true,
+   "lightTop": 0.75,
+   "lightW": 620
+  },
+  "sceneH": 720,
+  "sticker": "정재형 · 주방 · PH 5",
+  "title": "정재형·강민경·윤승아의<br>조명 3개",
   "sub": "주방 → 집 → 사무실 · LOUIS POULSEN"
  },
  {
@@ -19,23 +29,20 @@
    "사무실"
   ],
   "room": "주방",
-  "img": "cut/jungjaehyung-ph5-pendant_cut.png",
-  "imgW": 520,
+  "scene": {
+   "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+   "anchor": "hang",
+   "imgH": 200,
+   "gap": 120,
+   "tableTop": 170,
+   "tableW": 700,
+   "wood": true,
+   "lightTop": 0.75,
+   "lightW": 560
+  },
+  "sticker": "정재형 · 주방 · PH 5 펜던트",
   "fact": "게스트와 마주 앉는 긴 나무 테이블 위에 달려 있다.",
-  "rows": [
-   [
-    "WHO",
-    "정재형 · 요정재형"
-   ],
-   [
-    "OBJECT",
-    "PH 5 펜던트 램프"
-   ],
-   [
-    "SOURCE",
-    "하퍼스바자 2026.1.24 · 셀러리 No.240"
-   ]
-  ]
+  "src": "하퍼스바자 2026.1.24 · 셀러리 No.240"
  },
  {
   "type": "room",
@@ -47,23 +54,17 @@
    "사무실"
   ],
   "room": "집",
-  "img": "cut/mingki-louispoulsen_cut.png",
-  "imgH": 400,
+  "scene": {
+   "img": "cut/mingki-louispoulsen_cut.png",
+   "anchor": "floor",
+   "imgH": 470,
+   "shade": 0.1,
+   "lightTop": 1.0,
+   "lightW": 420
+  },
+  "sticker": "강민경 · 집 · PH 플로어 램프",
   "fact": "강민경이 직접 산 조명이다.",
-  "rows": [
-   [
-    "WHO",
-    "강민경 · ‘따뜻한 빈티지 하우스’"
-   ],
-   [
-    "OBJECT",
-    "PH 3½-2½ 플로어 램프"
-   ],
-   [
-    "SOURCE",
-    "여성조선 2020.7.24 · 셀러리 No.012"
-   ]
-  ]
+  "src": "여성조선 2020.7.24 · 셀러리 No.012"
  },
  {
   "type": "room",
@@ -75,23 +76,19 @@
    "사무실"
   ],
   "room": "사무실",
-  "img": "cut/seunga-panthella_cut.png",
-  "imgH": 390,
+  "scene": {
+   "img": "cut/seunga-panthella_cut.png",
+   "anchor": "table",
+   "imgH": 260,
+   "tableTop": 190,
+   "tableW": 620,
+   "shade": 0.5,
+   "lightTop": 0.9,
+   "lightW": 460
+  },
+  "sticker": "윤승아 · 사무실 · 판텔라",
   "fact": "작업 테이블 위에 놓여 있었다.",
-  "rows": [
-   [
-    "WHO",
-    "윤승아 · 사무실"
-   ],
-   [
-    "OBJECT",
-    "판텔라 160 포터블"
-   ],
-   [
-    "SOURCE",
-    "엘르 2020.11.9 · 셀러리 No.013"
-   ]
-  ]
+  "src": "엘르 2020.11.9 · 셀러리 No.013"
  },
  {
   "type": "grid",
@@ -137,7 +134,8 @@
     "포울 헤닝센의 PH 램프"
    ]
   ],
-  "principle": "전구를 보이지 않게 한다.<br>여러 겹의 갓이 빛을 한 번 거른다."
+  "principle": "전구를 보이지 않게 한다.<br>여러 겹의 갓이 빛을 한 번 거른다.",
+  "tone": "light"
  },
  {
   "type": "summary",

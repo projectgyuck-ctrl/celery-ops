@@ -21,7 +21,13 @@
 
 # 캐러셀 (4색, 12/14부터 인스타 기본)
 
-기본은 방 이동 투어 (`example_tour_louispoulsen.json`): 표지 → `room` 방 카드 3장 → `grid` → `heritage`(`lead`에 브랜드 감성 한 문장) → `summary` 요약표. 리빙 인기 게시물은 실제 공간·방 이동이 주류라서 (12/14 100개 분석). 아래 7장 구성은 예비안.
+기본은 방 이동 투어 (`example_tour_louispoulsen.json`): `cover`(+`scene`) → `room` 방 카드 3장 → `grid` → `heritage`(`tone: light`, `lead`에 브랜드 감성 한 문장) → `summary` 요약표. 리빙 인기 게시물은 실제 공간·방 이동이 주류라서 (12/14 100개 분석). 아래 7장 구성은 예비안.
+
+`scene` (위치 그림): 실제 제품 사진 + 출처에 나온 위치만 평면 도형으로.
+- `anchor`: `hang`(펜던트, 테이블 위에 매달림) / `table`(테이블 위에 놓임) / `floor`(바닥에 섬)
+- `imgH` 제품 높이, `tableTop` 바닥에서 테이블 높이, `tableW` 테이블 길이, `wood: true`는 출처에 '나무'라고 나온 가구에만
+- `shade` 빛이 시작하는 높이(제품 높이 대비), `lightTop`/`lightW` 빛 모양, `cord` 펜던트 줄 길이
+- `sticker`: 이름 · 장소 · 물건 라벨 (얼굴 대신)
 
 `carousel.js`. 색은 네 가지만 쓴다: 아이보리 `#F4F1EA`, 셀러리 그린 `#20301F`, 연한 셀러리 `#DCE8D2`, 먹색 `#1D1D1B`. 그림자, 그라데이션, 이모지, 가격표처럼 보이는 배치는 넣지 않는다. 사이트 색은 바꾸지 않는다 (이 색은 SNS 카드에만).
 

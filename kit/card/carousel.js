@@ -9,6 +9,27 @@ const base = path.dirname(path.resolve(SPEC));
 const b64 = p => { const f = path.isAbsolute(p) ? p : path.join(base, p); return `data:image/png;base64,${fs.readFileSync(f).toString('base64')}`; };
 const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 const IV = '#F4F1EA', GR = '#20301F', PC = '#DCE8D2', INK = '#1D1D1B';
+// 우드는 재질 색: 출처에 '나무'라고 나온 가구에만 쓴다 (12/14 리빙 인기 게시물 분석: 따뜻한 우드 85%)
+const WOOD = '#B8895A';
+const pngSize = p => { const b = fs.readFileSync(path.isAbsolute(p) ? p : path.join(base, p)); return [b.readUInt32BE(16), b.readUInt32BE(20)]; };
+// 장면 그림: 제품 사진(실물) + 출처에 나온 위치만 평면 도형으로 (테이블·바닥·빛이 닿는 자리). 얼굴·사진 합성 없음
+const scenePanel = (sc, H, sticker) => {
+  const W = 912, floorY = H - 40, [nw, nh] = pngSize(sc.img), ih = sc.imgH, iw = ih * nw / nh, cx = W / 2;
+  const surf = sc.anchor === 'floor' ? floorY : floorY - sc.tableTop;
+  const top = sc.anchor === 'hang' ? surf - (sc.gap || 110) - ih : surf - ih;
+  const y1 = top + ih * (sc.shade ?? 1), tw = iw * (sc.lightTop ?? 0.8) / 2, bw = (sc.lightW || 500) / 2;
+  const mat = sc.wood ? WOOD : GR, tl = cx - (sc.tableW || 0) / 2;
+  return `<div style="position:relative;height:${H}px;background:${PC};overflow:hidden">
+    <div style="position:absolute;left:0;top:0;width:${W}px;height:${H}px;background:${IV};clip-path:polygon(${cx - tw}px ${y1}px,${cx + tw}px ${y1}px,${cx + bw}px ${surf}px,${cx - bw}px ${surf}px)"></div>
+    <div style="position:absolute;left:0;right:0;top:${floorY}px;border-top:2px solid ${GR}"></div>
+    ${sc.anchor !== 'floor' && sc.tableW ? `<div style="position:absolute;left:${tl}px;top:${surf}px;width:${sc.tableW}px;height:14px;background:${mat}"></div>
+      <div style="position:absolute;left:${tl + 34}px;top:${surf + 14}px;width:10px;height:${floorY - surf - 14}px;background:${mat}"></div>
+      <div style="position:absolute;left:${tl + sc.tableW - 44}px;top:${surf + 14}px;width:10px;height:${floorY - surf - 14}px;background:${mat}"></div>` : ''}
+    <img src="${b64(sc.img)}" style="position:absolute;left:${cx - iw / 2}px;top:${top}px;width:${iw}px;height:${ih}px">
+    ${sc.anchor === 'hang' ? `<div style="position:absolute;left:${cx - 1}px;top:0;width:2px;height:${top + ih * (sc.cord ?? 0.39)}px;background:${INK}"></div>` : ''}
+    ${sticker ? `<div class="S" style="position:absolute;left:24px;top:24px;background:${IV};border:2px solid ${GR};padding:8px 18px;font-weight:700;color:${GR}">${esc(sticker)}</div>` : ''}
+  </div>`;
+};
 const css = `
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1350px;font-family:'Noto Sans CJK KR',sans-serif;color:${INK};-webkit-font-smoothing:antialiased;word-break:keep-all}
@@ -32,11 +53,16 @@ const page = (bg, fg, inner) => `<!doctype html><html><head><meta charset="utf-8
 const R = {
   // 매거진 표지형
   cover: s => page(IV, INK, `${top(s, 'CELERY ARCHIVE · 브랜드 기록', s.page)}
-    <div class="ph" style="flex:1;padding:40px 0 30px"><img src="${b64(s.img)}" style="max-width:${s.imgW || 760}px;max-height:${s.imgH || 560}px"></div>
+    ${s.scene ? `<div style="margin:34px 0 34px">${scenePanel(s.scene, s.sceneH || 760, s.sticker)}</div>` : `<div class="ph" style="flex:1;padding:40px 0 30px"><img src="${b64(s.img)}" style="max-width:${s.imgW || 760}px;max-height:${s.imgH || 560}px"></div>`}
     <div class="L" style="font-size:76px;color:${GR}">${s.title}</div>
     <div class="mono S" style="margin:26px 0 30px;color:${GR}">${esc(s.sub)}</div>${bot}`),
   // 헤리티지 포스터형
-  heritage: s => page(GR, IV, `${top(s, 'CELERY ARCHIVE · 브랜드 기록', s.page)}
+  heritage: s => s.tone === 'light' ? page(IV, INK, `${top(s, 'CELERY ARCHIVE · 브랜드 기록', s.page)}
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:46px">
+      ${s.lead ? `<div class="L" style="font-size:64px;color:${GR}">${s.lead}</div>` : ''}
+      ${s.years.map(([y, t]) => `<div style="display:flex;align-items:baseline;gap:40px;border-top:1.5px solid ${GR};padding-top:24px"><div class="L" style="font-size:110px;letter-spacing:-3px;line-height:1;color:${GR};width:330px">${esc(y)}</div><div class="M">${esc(t)}</div></div>`).join('')}
+      <div class="M serif" style="font-weight:700;color:${GR};background:${PC};padding:30px 34px">${s.principle}</div>
+    </div>${bot}`) : page(GR, IV, `${top(s, 'CELERY ARCHIVE · 브랜드 기록', s.page)}
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:46px">
       ${s.lead ? `<div class="M serif" style="font-weight:700;color:${PC}">${s.lead}</div>` : ''}
       ${s.years.map(([y, t]) => `<div><div class="L" style="font-size:150px;letter-spacing:-4px;line-height:1">${esc(y)}</div><div class="M" style="margin-top:10px">${esc(t)}</div></div>`).join('')}
@@ -60,10 +86,10 @@ const R = {
   // 방 이동 투어 (12/14 리빙 인기 게시물 100개 분석: 실제 공간·방 이동이 주류). 얼굴 대신 이름·장소·물건 라벨, 한 장에 사실 한 문장
   room: s => page(IV, INK, `${top(s, 'CELERY ARCHIVE · 집 기록', s.page)}
     <div class="mono S" style="margin-top:30px;color:${GR}">${s.tour.map(r => r === s.room ? `<b style="border-bottom:3px solid ${GR}">${esc(r)}</b>` : esc(r)).join(' → ')}</div>
-    <div class="L" style="font-size:120px;letter-spacing:-3px;color:${GR};margin:14px 0 22px">${esc(s.room)}</div>
-    <div class="ph" style="background:${PC};height:${s.panelH || 440}px"><img src="${b64(s.img)}" style="max-width:${s.imgW || 600}px;max-height:${s.imgH || 380}px"></div>
-    <div class="M serif" style="font-weight:700;color:${GR};margin:30px 0 26px">${s.fact}</div>
-    <table>${s.rows.map(([k, v]) => `<tr><td class="k mono S">${esc(k)}</td><td class="${k === 'SOURCE' ? 'S' : 'M'}">${v}</td></tr>`).join('')}</table>
+    <div class="L" style="font-size:110px;letter-spacing:-3px;color:${GR};margin:10px 0 24px">${esc(s.room)}</div>
+    ${scenePanel(s.scene, s.sceneH || 620, s.sticker)}
+    <div class="M serif" style="font-weight:700;color:${GR};margin:36px 0 12px">${s.fact}</div>
+    <div class="mono S">${esc(s.src)}</div>
     ${bot}`),
   // 요약 (저장 이유): 번호 · 브랜드 · 물건 · 장소
   summary: s => page(IV, INK, `${top(s, `CELERY ARCHIVE · INDEX`, s.page)}
