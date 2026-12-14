@@ -1,0 +1,156 @@
+[
+ {
+  "type": "cover",
+  "file": "lp7_01_cover.png",
+  "page": "01 / 07",
+  "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+  "imgW": 620,
+  "imgH": 540,
+  "title": "루이스 폴센이 파는 것은<br>눈부시지 않은 빛이다.",
+  "sub": "LOUIS POULSEN · 1874 COPENHAGEN"
+ },
+ {
+  "type": "heritage",
+  "file": "lp7_02_heritage.png",
+  "page": "02 / 07",
+  "years": [
+   [
+    "1874",
+    "덴마크 코펜하겐에서 시작"
+   ],
+   [
+    "1920s",
+    "포울 헤닝센의 PH 램프"
+   ]
+  ],
+  "principle": "전구를 보이지 않게 한다.<br>여러 겹의 갓이 빛을 한 번 거른다."
+ },
+ {
+  "type": "label",
+  "file": "lp7_03_no240.png",
+  "page": "03 / 07",
+  "no": "240",
+  "brand": "LOUIS POULSEN",
+  "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+  "imgW": 560,
+  "imgH": 420,
+  "rows": [
+   [
+    "OBJECT",
+    "PH 5 펜던트 램프, 1958"
+   ],
+   [
+    "PLACE",
+    "정재형 · 요정재형의 주방, 긴 나무 테이블 위"
+   ],
+   [
+    "SOURCE",
+    "하퍼스바자 2026.1.24"
+   ]
+  ]
+ },
+ {
+  "type": "label",
+  "file": "lp7_04_no012.png",
+  "page": "04 / 07",
+  "no": "012",
+  "brand": "LOUIS POULSEN",
+  "img": "cut/mingki-louispoulsen_cut.png",
+  "imgH": 440,
+  "rows": [
+   [
+    "OBJECT",
+    "PH 3½-2½ 플로어 램프"
+   ],
+   [
+    "PLACE",
+    "강민경 · ‘따뜻한 빈티지 하우스’로 소개된 집"
+   ],
+   [
+    "NOTE",
+    "강민경이 직접 산 조명"
+   ],
+   [
+    "SOURCE",
+    "여성조선 2020.7.24"
+   ]
+  ]
+ },
+ {
+  "type": "label",
+  "file": "lp7_05_no013.png",
+  "page": "05 / 07",
+  "no": "013",
+  "brand": "LOUIS POULSEN",
+  "img": "cut/seunga-panthella_cut.png",
+  "imgH": 450,
+  "rows": [
+   [
+    "OBJECT",
+    "판텔라 160 포터블, 베르너 판톤 1971"
+   ],
+   [
+    "PLACE",
+    "윤승아 · 사무실 작업 테이블 위"
+   ],
+   [
+    "SOURCE",
+    "엘르 2020.11.9"
+   ]
+  ]
+ },
+ {
+  "type": "grid",
+  "file": "lp7_06_grid.png",
+  "page": "06 / 07",
+  "title": "자리는 다르고,<br>만든 회사는 같다.",
+  "cells": [
+   {
+    "place": "주방",
+    "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+    "imgW": 250,
+    "celeb": "정재형",
+    "obj": "PH 5"
+   },
+   {
+    "place": "집",
+    "img": "cut/mingki-louispoulsen_cut.png",
+    "imgH": 340,
+    "celeb": "강민경",
+    "obj": "PH 플로어 램프"
+   },
+   {
+    "place": "사무실",
+    "img": "cut/seunga-panthella_cut.png",
+    "imgH": 300,
+    "celeb": "윤승아",
+    "obj": "판텔라"
+   }
+  ]
+ },
+ {
+  "type": "index",
+  "file": "lp7_07_index.png",
+  "page": "07 / 07",
+  "head": "LOUIS POULSEN · 셀러리 기록 3",
+  "rows": [
+   {
+    "no": "240",
+    "obj": "PH 5 펜던트 램프",
+    "who": "정재형 · 하퍼스바자 2026.1.24"
+   },
+   {
+    "no": "012",
+    "obj": "PH 3½-2½ 플로어 램프",
+    "who": "강민경 · 여성조선 2020.7.24"
+   },
+   {
+    "no": "013",
+    "obj": "판텔라 160 포터블",
+    "who": "윤승아 · 엘르 2020.11.9"
+   }
+  ],
+  "question": "집에서 가장 오래 켜 두는 조명은<br>어디에 있나요?",
+  "note": "기록과 출처 전체 · celeryzip.com"
+ }
+]
