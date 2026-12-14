@@ -72,7 +72,6 @@ def build(it, draft=False):
     errs = validate(it)
     if errs and not draft:
         raise ValueError("; ".join(errs))
-    affiliate = any(l.get("affiliate") for l in it.get("links", []))
     ep = f" {it['episode']}" if it.get("episode") else ""
     srcs = [f"{s['outlet']}({_dot(s['date'])}) — {s['title']}" for s in it.get("sources", [])]
     ppl = f"PPL(협찬) 여부: {PPL_LINE.get(it.get('ppl'), '확인 필요')}"
@@ -87,12 +86,13 @@ def build(it, draft=False):
             "price_line": _price_line(it.get("price", {})), "notice": SITE_NOTICE,
             "links": links("site")}
     title = f"{it['celeb']}의 {it['product']} | {it['brand']} 기록"
-    blog = ([DISCLOSURE, ""] if affiliate else []) + [
+    # 글에는 구매 링크가 없고 셀러리 기록 링크만 있으므로 제휴 고지 줄을 넣지 않는다 (2026-12-14). 제휴 링크와 고지는 사이트에.
+    blog = [
         f"# {title}", "", "## 나온 장면", it["description"], f"({it['show']}{ep}, {_dot(it['broadcast_date'])})", "",
         "## 기록 카드", f"- 브랜드: {it['brand']}", f"- 제품명: {it['product']}", f"- {ppl}", "",
         "## 출처", *[f"- {s} {src['url']}" for s, src in zip(srcs, it.get("sources", []))], "",
         f"셀러리 기록 전체: /item/{it['slug']}/?src={subid('blog', it['slug'])}"]
-    threads = ([DISCLOSURE] if affiliate else []) + [
+    threads = [
         f"{it['celeb']}의 {it['product']} ({it['brand']}).", it["description"],
         f"출처: {srcs[0] if srcs else '확인 필요'}",
         f"기록: /item/{it['slug']}/?src={subid('threads', it['slug'])}"]

@@ -42,10 +42,10 @@ def test_checked_price_needs_date():
     p = dict(BASE["price"]); p["checked_at"] = ""
     assert any("확인일" in e for e in validate(item(price=p)))
 
-def test_disclosure_is_first_line_when_affiliate():
+def test_posts_have_no_disclosure_line_because_they_carry_no_purchase_link():
     out = build(item())
-    assert out["blog"].splitlines()[0] == DISCLOSURE
-    assert out["threads"].splitlines()[0] == DISCLOSURE
+    assert DISCLOSURE not in out["blog"] and DISCLOSURE not in out["threads"]
+    assert "link.coupang.com" not in out["blog"] and "link.coupang.com" not in out["threads"]
 
 def test_no_disclosure_without_affiliate_links():
     out = build(item(links=[{"label": "공식몰", "url": "https://brand.example", "affiliate": False}]))
