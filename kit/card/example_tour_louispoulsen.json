@@ -1,0 +1,173 @@
+[
+ {
+  "type": "cover",
+  "file": "lp_t01_cover.png",
+  "page": "01 / 07",
+  "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+  "imgW": 680,
+  "imgH": 600,
+  "title": "세 집, 같은 빛",
+  "sub": "주방 → 집 → 사무실 · LOUIS POULSEN"
+ },
+ {
+  "type": "room",
+  "file": "lp_t02_kitchen.png",
+  "page": "02 / 07",
+  "tour": [
+   "주방",
+   "집",
+   "사무실"
+  ],
+  "room": "주방",
+  "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+  "imgW": 520,
+  "fact": "게스트와 마주 앉는 긴 나무 테이블 위에 달려 있다.",
+  "rows": [
+   [
+    "WHO",
+    "정재형 · 요정재형"
+   ],
+   [
+    "OBJECT",
+    "PH 5 펜던트 램프"
+   ],
+   [
+    "SOURCE",
+    "하퍼스바자 2026.1.24 · 셀러리 No.240"
+   ]
+  ]
+ },
+ {
+  "type": "room",
+  "file": "lp_t03_home.png",
+  "page": "03 / 07",
+  "tour": [
+   "주방",
+   "집",
+   "사무실"
+  ],
+  "room": "집",
+  "img": "cut/mingki-louispoulsen_cut.png",
+  "imgH": 400,
+  "fact": "강민경이 직접 산 조명이다.",
+  "rows": [
+   [
+    "WHO",
+    "강민경 · ‘따뜻한 빈티지 하우스’"
+   ],
+   [
+    "OBJECT",
+    "PH 3½-2½ 플로어 램프"
+   ],
+   [
+    "SOURCE",
+    "여성조선 2020.7.24 · 셀러리 No.012"
+   ]
+  ]
+ },
+ {
+  "type": "room",
+  "file": "lp_t04_office.png",
+  "page": "04 / 07",
+  "tour": [
+   "주방",
+   "집",
+   "사무실"
+  ],
+  "room": "사무실",
+  "img": "cut/seunga-panthella_cut.png",
+  "imgH": 390,
+  "fact": "작업 테이블 위에 놓여 있었다.",
+  "rows": [
+   [
+    "WHO",
+    "윤승아 · 사무실"
+   ],
+   [
+    "OBJECT",
+    "판텔라 160 포터블"
+   ],
+   [
+    "SOURCE",
+    "엘르 2020.11.9 · 셀러리 No.013"
+   ]
+  ]
+ },
+ {
+  "type": "grid",
+  "file": "lp_t05_same.png",
+  "page": "05 / 07",
+  "title": "자리는 다르고,<br>만든 회사는 같다.",
+  "cells": [
+   {
+    "place": "주방",
+    "img": "cut/jungjaehyung-ph5-pendant_cut.png",
+    "imgW": 250,
+    "celeb": "정재형",
+    "obj": "PH 5"
+   },
+   {
+    "place": "집",
+    "img": "cut/mingki-louispoulsen_cut.png",
+    "imgH": 340,
+    "celeb": "강민경",
+    "obj": "PH 플로어 램프"
+   },
+   {
+    "place": "사무실",
+    "img": "cut/seunga-panthella_cut.png",
+    "imgH": 300,
+    "celeb": "윤승아",
+    "obj": "판텔라"
+   }
+  ]
+ },
+ {
+  "type": "heritage",
+  "file": "lp_t06_brand.png",
+  "page": "06 / 07",
+  "lead": "루이스 폴센이 파는 것은<br>눈부시지 않은 빛이다.",
+  "years": [
+   [
+    "1874",
+    "덴마크 코펜하겐에서 시작"
+   ],
+   [
+    "1920s",
+    "포울 헤닝센의 PH 램프"
+   ]
+  ],
+  "principle": "전구를 보이지 않게 한다.<br>여러 겹의 갓이 빛을 한 번 거른다."
+ },
+ {
+  "type": "summary",
+  "file": "lp_t07_summary.png",
+  "page": "07 / 07",
+  "head": "LOUIS POULSEN · 셀러리 기록 3",
+  "rows": [
+   {
+    "no": "240",
+    "obj": "PH 5 펜던트",
+    "brand": "루이스 폴센",
+    "place": "정재형의 주방",
+    "src": "하퍼스바자 2026.1.24"
+   },
+   {
+    "no": "012",
+    "obj": "PH 3½-2½ 플로어",
+    "brand": "루이스 폴센",
+    "place": "강민경의 집",
+    "src": "여성조선 2020.7.24"
+   },
+   {
+    "no": "013",
+    "obj": "판텔라 160",
+    "brand": "루이스 폴센",
+    "place": "윤승아의 사무실",
+    "src": "엘르 2020.11.9"
+   }
+  ],
+  "question": "집에서 가장 오래 켜 두는 조명은<br>어디에 있나요?",
+  "note": "기록과 출처 전체 · celeryzip.com"
+ }
+]

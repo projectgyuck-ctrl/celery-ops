@@ -38,6 +38,7 @@ const R = {
   // 헤리티지 포스터형
   heritage: s => page(GR, IV, `${top(s, 'CELERY ARCHIVE · 브랜드 기록', s.page)}
     <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:46px">
+      ${s.lead ? `<div class="M serif" style="font-weight:700;color:${PC}">${s.lead}</div>` : ''}
       ${s.years.map(([y, t]) => `<div><div class="L" style="font-size:150px;letter-spacing:-4px;line-height:1">${esc(y)}</div><div class="M" style="margin-top:10px">${esc(t)}</div></div>`).join('')}
       <div class="M serif" style="font-weight:700;color:${PC};padding-top:34px;border-top:1.5px solid ${PC}">${s.principle}</div>
     </div>${bot}`),
@@ -56,6 +57,21 @@ const R = {
         <div class="ph" style="flex:1;padding:24px 0"><img src="${b64(c.img)}" style="max-width:${c.imgW || 240}px;max-height:${c.imgH || 330}px"></div>
         <div class="M" style="font-weight:700">${esc(c.celeb)}</div><div class="S">${esc(c.obj)}</div></div>`).join('')}
     </div>${bot}`),
+  // 방 이동 투어 (12/14 리빙 인기 게시물 100개 분석: 실제 공간·방 이동이 주류). 얼굴 대신 이름·장소·물건 라벨, 한 장에 사실 한 문장
+  room: s => page(IV, INK, `${top(s, 'CELERY ARCHIVE · 집 기록', s.page)}
+    <div class="mono S" style="margin-top:30px;color:${GR}">${s.tour.map(r => r === s.room ? `<b style="border-bottom:3px solid ${GR}">${esc(r)}</b>` : esc(r)).join(' → ')}</div>
+    <div class="L" style="font-size:120px;letter-spacing:-3px;color:${GR};margin:14px 0 22px">${esc(s.room)}</div>
+    <div class="ph" style="background:${PC};height:${s.panelH || 440}px"><img src="${b64(s.img)}" style="max-width:${s.imgW || 600}px;max-height:${s.imgH || 380}px"></div>
+    <div class="M serif" style="font-weight:700;color:${GR};margin:30px 0 26px">${s.fact}</div>
+    <table>${s.rows.map(([k, v]) => `<tr><td class="k mono S">${esc(k)}</td><td class="${k === 'SOURCE' ? 'S' : 'M'}">${v}</td></tr>`).join('')}</table>
+    ${bot}`),
+  // 요약 (저장 이유): 번호 · 브랜드 · 물건 · 장소
+  summary: s => page(IV, INK, `${top(s, `CELERY ARCHIVE · INDEX`, s.page)}
+    <div class="mono S" style="margin:50px 0 18px;color:${GR}">${esc(s.head)}</div>
+    <table><tr>${['No.', '브랜드 · 물건', '장소'].map(h => `<td class="mono S" style="color:${GR};padding:12px 0">${h}</td>`).join('')}</tr>
+    ${s.rows.map(r => `<tr><td style="width:250px;padding:26px 0"><span class="L" style="font-size:66px;color:${GR}">${esc(r.no)}</span></td><td style="padding:26px 0"><div class="M" style="font-weight:700">${esc(r.obj)}</div><div class="S">${esc(r.brand)}</div></td><td style="padding:26px 0;width:300px"><div class="M">${esc(r.place)}</div><div class="S">${esc(r.src)}</div></td></tr>`).join('')}</table>
+    <div style="margin-top:auto;margin-bottom:44px"><div class="M serif" style="color:${GR};font-weight:700">${s.question}</div>
+    <div class="mono S" style="margin-top:18px">${esc(s.note)}</div></div>${bot}`),
   // 인덱스형
   index: s => page(IV, INK, `${top(s, `CELERY ARCHIVE · INDEX`, s.page)}
     <div class="mono S" style="margin:56px 0 18px;color:${GR}">${esc(s.head)}</div>
