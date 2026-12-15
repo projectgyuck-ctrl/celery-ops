@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-16",
+  "picks": [
+    {
+      "rank": 1,
+      "slug": "hyojin-benjaminmoore-paint",
+      "site_url": "https://celeryzip.com/item/hyojin-benjaminmoore-paint/",
+      "traffic": {
+        "metric": "유튜브 원본 영상 누적 조회수 (YouTube 영상 페이지의 ytInitialPlayerResponse videoDetails.viewCount 값)",
+        "value": "1,549,257회",
+        "period": "2024-10-08 영상 게시 ~ 2026-12-16 08:00 측정",
+        "measured_at": "2026-12-16",
+        "source": "YouTube 〈당분간 공효진〉 '공효진의 새로운 집을 소개합니다' — https://www.youtube.com/watch?v=xvVXL6eZwSk"
+      },
+      "rank_basis": "오늘 같은 방식으로 잰 후보별 조회수는 이영자 전참시 드림하우스 1,842,988회, 김숙 해외여행 필수템 1,641,311회, 공효진 집 공개 1,549,257회, 이사배 관리템 1,073,061회, 강주은 코스트코 생필품 613,498회, 전소미 룸투어 572,266회입니다. 이영자는 12-13(르벤호프)·12-14(코만단테)에 같은 영상에서 이미 두 건을 냈고 남은 항목이 224만 원 블렌더와 29,500원 물병이라 이번에는 피했고, 김숙 영상은 그 항목(포켓베드 전기매트)을 12-14에 이미 냈습니다. 그래서 아직 다루지 않은 영상 가운데 조회수가 가장 높은 공효진 집 공개 영상(1,549,257회)에서, 이 영상에 나온 12개 항목 중 아직 마케팅에 쓰지 않은 것을 골랐습니다. 집 공개 영상의 페이지뷰가 사이트에서 상위 5개 경로에 들지 않아(최근 72시간 19회 미만) 유입은 영상 화제성에 기대는 후보입니다. 네이버 검색 지수는 주제어 '벤자민무어' 3개월 일평균 19.9로 매일 검색이 잡히는 편입니다.",
+      "why_now": "2024년 10월 8일 공효진이 집을 공개한 유튜브 영상에서 거실 벽을 페일 셀러리, 주방 벽을 비치 플럼으로 칠했다고 직접 설명했고, 12월 16일 이 영상의 누적 조회수가 1,549,257회입니다.",
+      "quote": {
+        "text": "",
+        "source_url": "",
+        "timestamp": ""
+      },
+      "brand_facts": [
+        {
+          "fact": "벤자민무어는 1883년부터 색을 만들어 온 미국 페인트 회사로, 공식 소개에 'We've been dreaming in color since 1883'이라고 적고 있습니다.",
+          "source_url": "https://www.benjaminmoore.com/en-us/about-us"
+        },
+        {
+          "fact": "한국 공식몰은 '벤 무광' 1L를 45,900원, '벤 에그쉘광'을 48,000원에 표시하고 배송비 3,500원(7만 원 이상 무료)을 안내합니다.",
+          "source_url": "https://www.benjaminmoore.co.kr/goods/goods_view.php?goodsNo=3"
+        }
+      ],
+      "image": {
+        "url": "https://celeryzip.com/products/hyojin-benjaminmoore.jpg",
+        "source": "브랜드 공식"
+      },
+      "site_visits": {
+        "metric": "Cloudflare Web Analytics 페이지뷰·방문 (봇 제외)",
+        "site_page_views": "668회",
+        "site_visits": "642회",
+        "period": "최근 72시간 (2026-12-16 08:07 KST 기준, 2026-12-13 08:07 ~ 2026-12-16 08:07)",
+        "measured_at": "2026-12-16",
+        "source": "Cloudflare Web Analytics — celeryzip.com (사이트 태그 08f3e0bbd2854fcdbbad62d1e4096772, Exclude bots=Yes, Last 72 hours). 이 가운데 ChromeHeadless 205페이지뷰는 사이트 검증용 자동 브라우저(미국 IP 572페이지뷰)가 섞인 값이라 실제 국내 방문은 Korea, South 92페이지뷰 수준입니다",
+        "item_path": "/item/hyojin-benjaminmoore-paint/",
+        "item_page_views": "상위 5개 경로 밖 — 19회 미만 (같은 기간 상위: / 183, /brands/ 36, /item/hwajung-skeppshult/ 20, /brands/staub/ 19, /item/kangjueun-staub-cocotte/ 19)"
+      },
+      "naver_trend": {
+        "metric": "네이버 데이터랩 검색어트렌드 상대 지수 (조회기간 내 최다 검색량=100, 통합검색·전체·일간)",
+        "topic": "벤자민무어",
+        "sub_keywords": [
+          "벤자민무어"
+        ],
+        "avg": "3개월 일평균 19.9",
+        "peak": "32.7 (2026-09-30)",
+        "latest": "18.9 (2026-12-14)",
+        "period": "2026-09-15 ~ 2026-12-15 (일간, 12-15은 익일 반영 전이라 0)",
+        "measured_at": "2026-12-16",
+        "source": "네이버 데이터랩 검색어트렌드 — https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_60a29ad69175303b576aa7e45b771ecd (내려받은 일별 xlsx downloads/datalab-6.xlsx)"
+      }
+    },
+    {
+      "rank": 2,
+      "slug": "saebae-yushimol",
+      "site_url": "https://celeryzip.com/item/saebae-yushimol/",
+      "traffic": {
+        "metric": "유튜브 원본 영상 누적 조회수 (YouTube 영상 페이지의 ytInitialPlayerResponse videoDetails.viewCount 값)",
+        "value": "1,073,061회",
+        "period": "2025-07-14 영상 게시 ~ 2026-12-16 08:00 측정",
+        "measured_at": "2026-12-16",
+        "source": "YouTube 〈RISABAE〉 '제가 진짜 쓰는 관리템은 뭐냐면요 (feat.뉴하우스 공개)' — https://www.youtube.com/watch?v=2hjINL7MzjM"
+      },
+      "rank_basis": "오늘 잰 후보 가운데 네 번째 조회수(1,073,061회)이고, 1순위와 셀럽·영상이 겹치지 않습니다. 이사배 욕실 공개 영상에는 물건이 4개 있는데 아직 마케팅에 쓴 항목이 없어, 그중 가격대가 낮고 겨울에 매일 쓰는 치약을 골랐습니다. 주제어 '유시몰'은 3개월 일평균 35.9로 후보 중 네이버 검색이 가장 꾸준하고, 11-26에 지수 100을 찍었습니다. 사이트에서 이 항목 상세 페이지는 최근 72시간 상위 5개 경로에 들지 않았습니다(19회 미만).",
+      "why_now": "2025년 7월 14일 이사배가 새 집 욕실을 공개한 유튜브 영상에서 따로 쓰는 치약으로 꺼내 소개했고, 12월 16일 이 영상의 누적 조회수가 1,073,061회입니다.",
+      "quote": {
+        "text": "",
+        "source_url": "",
+        "timestamp": ""
+      },
+      "brand_facts": [
+        {
+          "fact": "유시몰은 1898년 영국에서 탄생한 구강케어 브랜드로, LG생활건강이 2020년 11월 글로벌 사업권을 인수해 2021년 3월 국내에 공식 출시했습니다.",
+          "source_url": "https://www.lghnh.com/m/news/press/view.jsp?seq=3559&title="
+        },
+        {
+          "fact": "용기를 흔한 플라스틱이 아닌 재활용이 쉬운 알루미늄 튜브로 만들고, 분홍빛 제형과 강한 상쾌함을 특징으로 내세운다고 LG생활건강이 밝혔습니다.",
+          "source_url": "https://www.lghnh.com/m/news/press/view.jsp?seq=3559&title="
+        },
+        {
+          "fact": "유시몰 화이트닝 치약은 106g 튜브형에 미백·잇몸(치주)질환 예방을 표기한 치약으로 등록돼 있습니다.",
+          "source_url": "https://prod.danawa.com/info/?pcode=101120648"
+        }
+      ],
+      "image": {
+        "url": "https://celeryzip.com/products/saebae-yushimol.jpg",
+        "source": "브랜드 공식"
+      },
+      "site_visits": {
+        "metric": "Cloudflare Web Analytics 페이지뷰·방문 (봇 제외)",
+        "site_page_views": "668회",
+        "site_visits": "642회",
+        "period": "최근 72시간 (2026-12-16 08:07 KST 기준, 2026-12-13 08:07 ~ 2026-12-16 08:07)",
+        "measured_at": "2026-12-16",
+        "source": "Cloudflare Web Analytics — celeryzip.com (사이트 태그 08f3e0bbd2854fcdbbad62d1e4096772, Exclude bots=Yes, Last 72 hours). ChromeHeadless 205페이지뷰(미국 IP 572페이지뷰)는 사이트 검증용 자동 브라우저가 섞인 값이고, Korea, South 92페이지뷰가 실제 국내 방문 규모입니다",
+        "item_path": "/item/saebae-yushimol/",
+        "item_page_views": "상위 5개 경로 밖 — 19회 미만 (같은 기간 상위: / 183, /brands/ 36, /item/hwajung-skeppshult/ 20, /brands/staub/ 19, /item/kangjueun-staub-cocotte/ 19)"
+      },
+      "naver_trend": {
+        "metric": "네이버 데이터랩 검색어트렌드 상대 지수 (조회기간 내 최다 검색량=100, 통합검색·전체·일간)",
+        "topic": "유시몰",
+        "sub_keywords": [
+          "유시몰"
+        ],
+        "avg": "3개월 일평균 35.9",
+        "peak": "100 (2026-11-26)",
+        "latest": "24.2 (2026-12-14)",
+        "period": "2026-09-15 ~ 2026-12-15 (일간, 12-15은 익일 반영 전이라 0)",
+        "measured_at": "2026-12-16",
+        "source": "네이버 데이터랩 검색어트렌드 — https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_60a29ad69175303b576aa7e45b771ecd (내려받은 일별 xlsx downloads/datalab-6.xlsx)"
+      }
+    },
+    {
+      "rank": 3,
+      "slug": "somi-okchun-rug",
+      "site_url": "https://celeryzip.com/item/somi-okchun-rug/",
+      "traffic": {
+        "metric": "유튜브 원본 영상 누적 조회수 (YouTube 영상 페이지의 ytInitialPlayerResponse videoDetails.viewCount 값)",
+        "value": "572,266회",
+        "period": "2025-08-07 영상 게시 ~ 2026-12-16 08:00 측정",
+        "measured_at": "2026-12-16",
+        "source": "YouTube 〈IMOS 전소미〉 '어서와 전소미 집은 처음이지?' — https://www.youtube.com/watch?v=a9HGNxeyApY"
+      },
+      "rank_basis": "오늘 잰 후보 가운데 강주은 코스트코 영상(613,498회)보다 조회수는 조금 낮지만, 그 영상은 유료 프로모션이 포함된 영상이라 협찬 구분이 까다로워 피했습니다. 전소미 룸투어(572,266회)에서 아직 마케팅에 쓰지 않은 항목을 골랐고, 그중 공간에 남는 물건이면서 값이 11만 원대인 러그를 택했습니다. 다만 주제어 '옥춘 러그'는 3개월 일간 지수가 모두 0으로, 이 물건 이름으로는 네이버 검색이 잡히지 않습니다. 사이트에서 이 항목 상세 페이지도 최근 72시간 상위 5개 경로에 들지 않았습니다(19회 미만).",
+      "why_now": "2025년 8월 7일 전소미가 집을 처음 공개한 유튜브 영상에서 디자인 페어에서 사 온 러그로 소개했고, 12월 16일 이 영상의 누적 조회수가 572,266회입니다.",
+      "quote": {
+        "text": "",
+        "source_url": "",
+        "timestamp": ""
+      },
+      "brand_facts": [
+        {
+          "fact": "스튜디오 아록은 '아름다운 한국의 전통을 즐기면서 행복을 느끼다'를 내건 브랜드로, 섬유공예작가 손단비가 터프팅 건과 손바느질로 직접 만듭니다.",
+          "source_url": "https://www.29cm.co.kr/store/brand/23303"
+        },
+        {
+          "fact": "옥춘 러그는 한국 전통 사탕 옥춘을 모티프로 BCF 원사 100%와 미끄럼 방지 원단으로 만들고, 주문 후 제작하는 오더메이드 상품입니다.",
+          "source_url": "https://www.29cm.co.kr/products/2153652"
+        }
+      ],
+      "image": {
+        "url": "https://celeryzip.com/products/somi-okchun-rug.jpg",
+        "source": "브랜드 공식"
+      },
+      "site_visits": {
+        "metric": "Cloudflare Web Analytics 페이지뷰·방문 (봇 제외)",
+        "site_page_views": "668회",
+        "site_visits": "642회",
+        "period": "최근 72시간 (2026-12-16 08:07 KST 기준, 2026-12-13 08:07 ~ 2026-12-16 08:07)",
+        "measured_at": "2026-12-16",
+        "source": "Cloudflare Web Analytics — celeryzip.com (사이트 태그 08f3e0bbd2854fcdbbad62d1e4096772, Exclude bots=Yes, Last 72 hours). ChromeHeadless 205페이지뷰(미국 IP 572페이지뷰)는 사이트 검증용 자동 브라우저가 섞인 값이고, Korea, South 92페이지뷰가 실제 국내 방문 규모입니다",
+        "item_path": "/item/somi-okchun-rug/",
+        "item_page_views": "상위 5개 경로 밖 — 19회 미만 (같은 기간 상위: / 183, /brands/ 36, /item/hwajung-skeppshult/ 20, /brands/staub/ 19, /item/kangjueun-staub-cocotte/ 19)"
+      },
+      "naver_trend": {
+        "metric": "네이버 데이터랩 검색어트렌드 상대 지수 (조회기간 내 최다 검색량=100, 통합검색·전체·일간)",
+        "topic": "옥춘 러그",
+        "sub_keywords": [
+          "옥춘러그"
+        ],
+        "avg": "3개월 일평균 0 (92일 일간 지수 전부 0 — 데이터랩에 잡히는 검색이 없음)",
+        "peak": "0",
+        "latest": "0 (2026-12-14)",
+        "period": "2026-09-15 ~ 2026-12-15 (일간, 12-15은 익일 반영 전이라 0)",
+        "measured_at": "2026-12-16",
+        "source": "네이버 데이터랩 검색어트렌드 — https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_60a29ad69175303b576aa7e45b771ecd (내려받은 일별 xlsx downloads/datalab-6.xlsx)"
+      }
+    }
+  ]
+}
