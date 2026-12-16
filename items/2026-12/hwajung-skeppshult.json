@@ -1,0 +1,55 @@
+{
+  "slug": "hwajung-skeppshult",
+  "no": 270,
+  "category": "주방·실생활",
+  "celeb": "최화정",
+  "show": "유튜브 〈안녕하세요 최화정이에요〉",
+  "episode": "최화정이 비빔 라면을 활용하는 5가지 신박한 방법",
+  "broadcast_date": "2024-07-04",
+  "brand": "Skeppshult (스캡슐트)",
+  "brand_ko": "스캡슐트",
+  "product": "트래디셔널 4구 무쇠 에그팬",
+  "price": {
+    "list_price": "462,900원",
+    "checked_price": "192,500원",
+    "checked_at": "2026-12-12",
+    "store": "쿠팡",
+    "status": "",
+    "price_note": "2026-12-12 쿠팡 트래디셔널 4구 무쇠 에그팬 192,500원. 12월 6일 확인가 185,940원에서 올랐고, 462,900원은 쿠팡 판매처가 적은 정가 표기입니다. 인덕션 4칸 20cm 무쇠입니다."
+  },
+  "description": "코팅 없이 반영구적으로 쓰는 스웨덴 무쇠 4구 팬입니다. 최화정이 비빔 라면 영상에서 스팸과 계란후라이를 구운 팬으로, 2025년 3월 김치 3종 영상에서도 계란후라이를 이 팬에 구웠습니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈안녕하세요 최화정이에요〉",
+      "date": "2024-07-04",
+      "title": "최화정이 비빔 라면을 활용하는 5가지 신박한 방법",
+      "url": "https://www.youtube.com/watch?v=atRPJDCZnZs",
+      "evidence": "2026-12-17 07:51 영상 페이지 표시 누적 조회수 1,293,370회. 주방에 놓인 4구 무쇠팬이 잡힌 장면(이 편은 더미식 비빔면 유료 프로모션 편)."
+    },
+    {
+      "outlet": "Skeppshult 공식",
+      "date": "2026-12-17",
+      "title": "Traditional Cast Iron Egg Pan 20x20 cm | Skeppshult",
+      "url": "https://skeppshult.com/products/egg-pan-20-cm-traditional",
+      "evidence": "1906년부터 스웨덴에서 주물 주방용품을 생산. 20.3×20.3cm, 높이 1.7cm, 2.4kg, 사전 시즈닝·합성 코팅 없음, 인덕션 포함 모든 열원 호환, 25년 무쇠 보증."
+    },
+    {
+      "outlet": "오늘의집",
+      "date": "2026-12-17",
+      "title": "스켑슐트 트래디셔널 에그 프라이팬 20cm",
+      "url": "https://store.ohou.se/goods/250077",
+      "evidence": "재질 철제(무쇠)·원목 손잡이, 제조국 스웨덴, 공식수입사 호프인터내셔널, 20×20cm·2.4kg."
+    }
+  ],
+  "ppl": "미확인",
+  "ppl_note": "유료 프로모션 편 장면 · 더미식 비빔면(2024.7.4)·클룹 애사비 소다(2025.3.6) 협업 편에서 확인 — 팬 자체가 협찬 품목이라는 근거는 없으나 두 편 모두 다른 브랜드의 유료 프로모션이라 장면만으로 내돈내산을 단정하지 않음 (2026-12-17 확인).",
+  "image_source": "브랜드 공식",
+  "image_note": "브랜드 공식 제품 컷. 방송·유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {
+      "label": "오늘의집",
+      "url": "https://store.ohou.se/goods/250077",
+      "affiliate": false
+    }
+  ]
+}

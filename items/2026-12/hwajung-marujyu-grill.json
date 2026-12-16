@@ -1,0 +1,48 @@
+{
+  "slug": "hwajung-marujyu-grill",
+  "no": 269,
+  "category": "주방·실생활",
+  "celeb": "최화정",
+  "show": "유튜브 〈안녕하세요 최화정이에요〉",
+  "episode": "쇼핑의 여왕 최화정이 뽑은 TOP20 편",
+  "broadcast_date": "2025-02-06",
+  "brand": "MARUJYU (마루쥬)",
+  "brand_ko": "마루쥬",
+  "product": "카나아미 세라믹 구이망 미니석쇠 소형 15cm (0703-001)",
+  "price": {
+    "list_price": "35,940원",
+    "checked_price": "26,180원",
+    "checked_at": "2026-12-13",
+    "store": "쿠팡",
+    "status": "",
+    "price_note": "2026-12-13 쿠팡 35,940→26,180원(27%), 일본 발송으로 12/23 도착 예정. 국내 배송은 오픈주방 28,400원(배송비 3,000원). 최화정은 인덕션을 쓰는 집이라 김·떡을 구울 때 이 석쇠를 꺼낸다고 말했습니다."
+  },
+  "description": "최화정이 1년 내내 쓴 물건을 꺼내며 첫 번째로 소개한 작은 세라믹 석쇠입니다. 인덕션 위에서 직화를 쓸 수 없으니 휴대용 버너에 이 석쇠를 올리고, 들기름과 참기름을 반반 발라 김을 굽거나 떡을 구워 먹는다고 했습니다. 받침 세라믹이 열을 고르게 올려 토스트·모찌 구이에도 같은 방식으로 씁니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈안녕하세요 최화정이에요〉",
+      "date": "2025-02-06",
+      "title": "쇼핑의 여왕 최화정이 뽑은 '인생템 TOP20' 최초공개 (달걀감바스,뽕뽑템)",
+      "url": "https://www.youtube.com/watch?v=LExPYIZqaUQ",
+      "evidence": "2026-12-17 07:51 영상 페이지 표시 누적 조회수 1,349,282회. 1년 내내 쓴 물건을 꺼내는 장면에서 세라믹 석쇠를 소개."
+    },
+    {
+      "outlet": "오픈주방",
+      "date": "2026-12-13",
+      "title": "마루주 세라믹 구이망",
+      "url": "https://openjubang.com/product/%EB%A7%88%EB%A3%A8%EC%A3%BC-%EC%84%B8%EB%9D%BC%EB%AF%B9-%EA%B5%AC%EC%9D%B4%EB%A7%9D/61974/category/2389/display/1/",
+      "evidence": "세라믹 열판+금속 구이망, 일본산, 28,400원."
+    }
+  ],
+  "ppl": "미확인",
+  "ppl_note": "유튜브 소개 장면 — 영상 설명란·화면의 협찬 표기는 따로 확인하지 않았습니다 (2026-12-17).",
+  "image_source": "브랜드 공식",
+  "image_note": "브랜드 공식 제품 컷. 방송·유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {
+      "label": "오픈주방",
+      "url": "https://openjubang.com/product/%EB%A7%88%EB%A3%A8%EC%A3%BC-%EC%84%B8%EB%9D%BC%EB%AF%B9-%EA%B5%AC%EC%9D%B4%EB%A7%9D/61974/category/2389/display/1/",
+      "affiliate": false
+    }
+  ]
+}
