@@ -1,0 +1,52 @@
+{
+  "slug": "gaeul-kwangjuyo-hangyeol-tableware",
+  "no": 309,
+  "category": "주방·실생활",
+  "celeb": "아이브 가을",
+  "show": "유튜브 〈가을의 온도〉 EP.40",
+  "episode": "집밥 브이로그에 나왔던 주방템 자세하게 보여드려요🍳",
+  "broadcast_date": "2026-12-16",
+  "brand": "KWANGJUYO (광주요)",
+  "brand_ko": "광주요",
+  "product": "한결 2인 그릇세트 12P",
+  "price": {
+    "list_price": "343,000원",
+    "checked_price": "343,000원",
+    "checked_at": "2026-12-18",
+    "store": "광주요 공식몰·29CM",
+    "status": "공식몰 품절(2026-12-18), 29CM 판매 중",
+    "price_note": "2026-12-18 광주요 공식몰·29CM 모두 343,000원(배송비 3,000원, 70,000원 이상 무료). 공식몰 페이지는 품절 표시이고 29CM에는 판매 중입니다. 29CM은 같은 한결 라인의 '2인 그릇세트 9P'(29CM 단독)를 256,000원에도 팝니다. 한결 2인 공기대접 세트 4P는 124,000원(정가, 에누리 최저 103,790원)."
+  },
+  "description": "부모님과 함께 그릇을 보러 갔다가 단순하고 단아한 디자인이 마음에 들어 바로 산 2인 그릇세트. 밥공기·국그릇·앞접시·종지가 들어 있다고 소개했습니다. 같은 자리에서 '연화 접시'도 따로 샀다고 말했습니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈가을의 온도〉",
+      "date": "2026-12-16",
+      "title": "집밥 브이로그에 나왔던 주방템 자세하게 보여드려요🍳 (가을의 온도 EP.40)",
+      "url": "https://www.youtube.com/watch?v=94WdN9YNhw8",
+      "evidence": "10:11 그릇 구간 — 'KWANGJUYO Hangyeol tableware set for two' 자막. 밥공기·국그릇·앞접시·종지가 든 세트, 부모님과 함께 구경하러 간 자리에서 단순하고 단아한 디자인이라 바로 샀다고 설명. 이어 'KWANGJUYO Yeonhwa plate / Bought separately along with the tableware set!' 자막. 자막 \"Sharing my favorite kitchen finds bought with my own money\" — 2026-12-18 확인."
+    },
+    {
+      "outlet": "광주요 공식 온라인몰",
+      "date": "2026-12-18",
+      "title": "한결 2인 그릇세트 12P",
+      "url": "https://ekwangjuyo.com/product/%ED%95%9C%EA%B2%B0-2%EC%9D%B8-%EA%B7%B8%EB%A6%87%EC%84%B8%ED%8A%B8-12p/8396/",
+      "evidence": "판매가 343,000원 · 소비자가 343,000원 · 배송비 3,000원(70,000원 이상 구매 시 무료) · 2026-12-18 페이지 품절 표시. 상세 구성은 상세페이지 참고로 적혀 있어 글자로 확인하지는 못함."
+    },
+    {
+      "outlet": "29CM (광주요 공식 브랜드 스토어)",
+      "date": "2026-12-18",
+      "title": "광주요(KWANGJUYO) 한결 2인 그릇세트 12P",
+      "url": "https://www.29cm.co.kr/products/2942234",
+      "evidence": "343,000원 / 판매자 (주)광주요 / 색상 설백·청백 / 동일모델 출시 2024.10 / 리뷰 5건 — 2026-12-18 확인."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "부모님과 함께 보고 직접 산 그릇이라고 본인 영상에서 말했고(자막 \"Sharing my favorite kitchen finds bought with my own money\"), 영상 설명란에 유료광고 표기가 없습니다(2026-12-18 확인). 〈가을의 온도〉는 아이브 가을의 개인 유튜브 채널이며, 영상 속 협찬 자막 단위 확인은 하지 않았습니다.",
+  "image_source": "브랜드 공식",
+  "image_note": "광주요 공식몰 제품 컷. 유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "광주요 공식몰", "url": "https://ekwangjuyo.com/product/%ED%95%9C%EA%B2%B0-2%EC%9D%B8-%EA%B7%B8%EB%A6%87%EC%84%B8%ED%8A%B8-12p/8396/", "affiliate": false},
+    {"label": "29CM", "url": "https://www.29cm.co.kr/products/2942234", "affiliate": false}
+  ]
+}
