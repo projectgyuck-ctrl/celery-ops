@@ -1,0 +1,45 @@
+{
+  "slug": "kangjueun-staub-cocotte",
+  "no": 312,
+  "category": "주방·실생활",
+  "celeb": "강주은",
+  "show": "얼루어 「너에게 이걸 추천해 주고 싶어! 강주은의 쟁여템」 · 유튜브 〈깡주은〉",
+  "episode": "직접 써보고 좋았던 쟁여템 5",
+  "broadcast_date": "2025-06-26",
+  "brand": "STAUB (스타우브)",
+  "brand_ko": "스타우브",
+  "product": "인덕션 원형 꼬꼬떼 16cm (블랙)",
+  "price": {
+    "list_price": "481,000원",
+    "checked_price": "162,690원",
+    "checked_at": "2026-12-15",
+    "store": "쿠팡",
+    "status": "",
+    "price_note": "2026-12-15 쿠팡 162,690원(병행수입). 츠빌링 코리아 공식 소비자가 481,000원이고 공식 수입사 DKSH 코리아 판매가는 169,000원입니다. 12월 13일에 끝난 쿠폰 적용가 130,690원은 더 이상 쓸 수 없습니다."
+  },
+  "description": "강주은이 직접 써보고 좋았다며 소개한 스타우브 냄비. 무쇠 주물에 에나멜 코팅이라 열이 오래 머물고 가스·인덕션·오븐 모두 쓸 수 있습니다. 기사에 크기가 적혀 있지 않아 1~2인용으로 가장 많이 팔리는 16cm로 연결했습니다.",
+  "sources": [
+    {
+      "outlet": "얼루어 코리아",
+      "date": "2025-06-26",
+      "title": "너에게 이걸 추천해 주고 싶어! 강주은의 쟁여템",
+      "url": "https://www.allurekorea.com/2025/06/26/%eb%84%88%ec%97%90%ea%b2%8c-%ec%9d%b4%ea%b1%b8-%ec%b6%94%ec%b2%9c%ed%95%b4-%ec%a3%bc%ea%b3%a0-%ec%8b%b6%ec%96%b4-%ea%b0%95%ec%a3%bc%ec%9d%80%ec%9d%98-%ec%9f%81%ec%97%ac%ed%85%9c/",
+      "evidence": "「스타우브 냄비」 감성과 기능 모두 잡은 주방의 아이콘, 스타우브 냄비. 에나멜 코팅 주물로 만들어져 열을 오래 머금고, 고르게 전달해주는 게 가장 큰 장점이에요. … 가스레인지, 인덕션, 오븐까지 모두 사용 가능해 실용성도 뛰어나고 — 2026-12-18 확인."
+    },
+    {
+      "outlet": "스타우브(츠빌링) 공식",
+      "date": "2026-12-18",
+      "title": "Staub La Cocotte Cocotte 16 cm, rund, Schwarz, Gusseisen",
+      "url": "https://www.zwilling.com/de/staub-la-cocotte-cocotte-16-cm-rund-schwarz-gusseisen-40509-480-0/40509-480-0.html",
+      "evidence": "16cm diameter, height 10cm, Enamel cast iron, 1.20 l, 2.26 kg, Made in France, heat resistant to 250°C, suitable for all cooktops incl. induction and oven — 2026-12-18 확인."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "얼루어 기사에 협찬 표기가 없고 강주은이 직접 써보고 소개한 쟁여템으로 다뤘습니다(2026-12-18 확인). 기사는 유튜브 〈깡주은〉 영상을 정리한 것이며, 영상 안 협찬 자막 단위 확인은 하지 않았습니다.",
+  "image_source": "브랜드 공식",
+  "image_note": "스타우브 제품 컷. 방송·유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "쿠팡", "url": "https://www.coupang.com/vp/products/204633", "affiliate": false},
+    {"label": "스타우브 공식 (츠빌링)", "url": "https://www.zwilling.com/de/staub-la-cocotte-cocotte-16-cm-rund-schwarz-gusseisen-40509-480-0/40509-480-0.html", "affiliate": false}
+  ]
+}
