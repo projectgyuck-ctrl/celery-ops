@@ -1,0 +1,51 @@
+{
+  "slug": "hyojin-ricecup",
+  "no": 314,
+  "category": "주방·실생활",
+  "celeb": "공효진",
+  "show": "유튜브 「당분간 공효진」 · 여성조선",
+  "episode": "공효진의 새로운 집을 소개합니다",
+  "broadcast_date": "2024-10-08",
+  "brand": "RICE (라이스)",
+  "brand_ko": "라이스",
+  "product": "멜라민 컵 (스트라이프 알파벳)",
+  "price": {
+    "list_price": "57,500원",
+    "checked_price": "56,250원",
+    "checked_at": "2026-12-19",
+    "store": "쿠팡",
+    "status": "",
+    "price_note": "2026-12-19 셀러리 확인가 56,250원(정가 57,500원). 셀러리가 연결한 쿠팡 판매 페이지 표시가는 63,000원입니다."
+  },
+  "description": "공효진이 집 공개 영상에서 부엌에 늘 놓고 쓰던 빨간 컵으로, 여성조선이 영상 캡처와 함께 라이스의 멜라민 컵이라고 소개했습니다. 덴마크 라이스는 가벼운 멜라민 소재와 다양한 패턴, 컬러풀한 색감으로 알려져 있습니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 「당분간 공효진」",
+      "date": "2024-10-08",
+      "title": "공효진의 새로운 집을 소개합니다",
+      "url": "https://www.youtube.com/watch?v=xvVXL6eZwSk",
+      "evidence": "2026-12-19 07:53 영상 페이지 표시 누적 조회수 1,549,862회. 부엌 소개 구간에 빨간 컵이 놓여 있는 장면(여성조선이 이 영상 캡처로 소개)."
+    },
+    {
+      "outlet": "여성조선",
+      "date": "2025-04-08",
+      "title": "셀럽들의 감각 넘치는 주방 아이템 ①",
+      "url": "http://woman.chosun.com/news/articleView.html?idxno=120290",
+      "evidence": "\"공효진 옆에 항상 있는 빨간색 컬러의 컵은 라이스의 제품이다. 덴마크 디자인 브랜드 라이스 제품은 가벼운 멜라민 소재, 다양한 패턴과 컬러풀한 색감으로 유명하다.\" — 2026-12-19 확인."
+    },
+    {
+      "outlet": "RICE 공식 (ricebyrice.com)",
+      "date": "2026-12-19",
+      "title": "About rice | Danish interior design — The story of rice",
+      "url": "https://ricebyrice.com/en-eu/pages/the-story-of-rice",
+      "evidence": "1998년 파리에 살던 Charlotte·Philippe Guéniau 부부가 시작한 덴마크 브랜드. 컬러풀한 멜라민 식기를 포함한 생활용품을 45개국 이상에서 판매한다고 소개합니다 — 2026-12-19 확인."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "본인 유튜브 집 공개 영상과 이를 다룬 여성조선 기사 모두 협찬·유료광고 표기가 없어 비협찬으로 적었습니다(2026-12-19 확인).",
+  "image_source": "브랜드 공식",
+  "image_note": "브랜드 공식 제품 컷. 유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "보스코 콜렉션 (Stripe Red Alphabet Cup RICE)", "url": "https://boscocollection.co.kr/shop_view/?idx=357", "affiliate": false}
+  ]
+}

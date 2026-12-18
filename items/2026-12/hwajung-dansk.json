@@ -1,0 +1,51 @@
+{
+  "slug": "hwajung-dansk",
+  "no": 315,
+  "category": "주방·실생활",
+  "celeb": "최화정",
+  "show": "유튜브 〈안녕하세요 최화정이에요〉 · 여성조선",
+  "episode": "최화정이 비빔 라면을 활용하는 5가지 신박한 방법",
+  "broadcast_date": "2024-07-04",
+  "brand": "DANSK (단스크)",
+  "brand_ko": "단스크",
+  "product": "코벤스타일 편수 냄비 (옐로우)",
+  "price": {
+    "list_price": "",
+    "checked_price": "274,000원",
+    "checked_at": "2026-12-19",
+    "store": "쿠팡",
+    "status": "",
+    "price_note": "2026-12-19 셀러리 확인가 274,000원. 2026-12-11 한국도자기 공식몰 덴스크 캐서롤 편수 2qt 162,000원(블루·품절), 옐로우는 국내 정식 판매처가 확인되지 않아 해외직구·병행 판매처 판매가입니다."
+  },
+  "description": "최화정의 노란 주방 도구 가운데 하나로 여성조선이 소개한 편수 냄비입니다. 단스크의 코벤스타일은 법랑을 입힌 강판에 원목 손잡이를 붙이고 뚜껑을 뒤집으면 받침대로 쓰는 구조로, 17.7cm(2L) 편수는 국·라면·오므라이스 같은 한 그릇 요리에 맞는 크기입니다.",
+  "sources": [
+    {
+      "outlet": "여성조선",
+      "date": "2024-09-03",
+      "title": "최화정 의식주 따라 하기 ②",
+      "url": "http://woman.chosun.com/news/articleView.html?idxno=117449",
+      "evidence": "\"4 1956년에 처음 생산된 단스크 편수냄비. 뚜껑을 냄비 받침으로도 쓸 수 있다.\" — 최화정의 노란 주방 도구로 소개. 2026-12-19 확인."
+    },
+    {
+      "outlet": "유튜브 〈안녕하세요 최화정이에요〉",
+      "date": "2024-07-04",
+      "title": "최화정이 비빔 라면을 활용하는 5가지 신박한 방법",
+      "url": "https://www.youtube.com/watch?v=atRPJDCZnZs",
+      "evidence": "2026-12-19 07:55 영상 페이지 표시 누적 조회수 1,293,565회. 주방에 놓인 옐로 편수 냄비가 잡힌 장면(이 편은 더미식 비빔면 유료 프로모션 편)."
+    },
+    {
+      "outlet": "DANSK 공식 (dansk.com)",
+      "date": "2026-12-19",
+      "title": "Kobenstyle Casserole 2QT, Goldenrod — Dansk",
+      "url": "https://dansk.com/products/2-qt-casserole-goldenrod",
+      "evidence": "Jens H. Quistgaard가 1955년 디자인. Enameled carbon steel, 뚜껑을 뒤집어 trivet으로 사용, Designed in Denmark, carefully crafted in Thailand — 2026-12-19 확인."
+    }
+  ],
+  "ppl": "미확인",
+  "ppl_note": "여성조선 2024.9.3 기사(매거진)에서 확인한 항목입니다. 2024.7.4 비빔면 편은 더미식 유료 프로모션 편이라 제품 자체의 협찬 여부는 단정하지 않고 미확인으로 적었습니다(2026-12-19).",
+  "image_source": "브랜드 공식",
+  "image_note": "브랜드 공식 제품 컷. 방송·유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "DANSK 공식", "url": "https://dansk.com/products/2-qt-casserole-goldenrod", "affiliate": false}
+  ]
+}
