@@ -1,0 +1,55 @@
+{
+  "slug": "somi-drunk-lovers-incense",
+  "no": 321,
+  "category": "취미·취향",
+  "celeb": "전소미",
+  "show": "유튜브 「IMOS 전소미」 · 하퍼스바자",
+  "episode": "어서와 전소미 집은 처음이지?",
+  "broadcast_date": "2025-08-07",
+  "brand": "BORNTOSTANDOUT (본투스탠드아웃)",
+  "brand_ko": "본투스탠드아웃",
+  "product": "드렁크 러버스 코리안 인센스 (Drunk Lovers)",
+  "price": {
+    "list_price": "58,000원",
+    "checked_price": "58,000원",
+    "checked_at": "2026-12-12",
+    "store": "국내 유통 판매처",
+    "status": "",
+    "price_note": "2026-12-12 국내 유통 판매처 확인가 58,000원(40개입 44g). 하퍼스바자 2025.8.10은 5만5천 원으로 적었고, 공식몰 표기는 47달러입니다."
+  },
+  "description": "전소미가 룸투어에서 소개한 인센스입니다. 시트로넬라·베르가못·자몽의 시트러스로 시작해 브랜디와 페퍼를 지나 앰버·샌달우드·바닐라로 남습니다. 반죽을 손으로 밀어 성형한 뒤 30일을 숙성해 만들고, 한 통에 40개(44g)가 들어 있습니다. 제조사는 동구밭, 국내 유통은 하우스바이림입니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈IMOS 전소미〉",
+      "date": "2025-08-07",
+      "title": "어서와 전소미 집은 처음이지?",
+      "url": "https://www.youtube.com/watch?v=a9HGNxeyApY",
+      "evidence": "2026-12-20 07:52 영상 페이지 표시 누적 조회수 572,878회. 향을 소개하는 장면에 'DRUNK LOVERS KOREAN INCENSE' 자막."
+    },
+    {
+      "outlet": "하퍼스바자",
+      "date": "2025-08-10",
+      "title": "'이게 다 전소미 픽?' 룸투어 속 브랜드·가격 전부 털었다",
+      "url": "https://www.harpersbazaar.co.kr/article/1886042",
+      "evidence": "전소미의 룸투어에 나온 인센스로 소개. 기사에 협찬·유료광고 표기 없음 — 2026-12-12 셀러리 항목 확인."
+    },
+    {
+      "outlet": "BORNTOSTANDOUT 공식몰",
+      "date": "2026-12-12",
+      "title": "Drunk Lovers Korean Incense",
+      "url": "https://borntostandout.kr/product/drunk-lovers-korean-incense/1210/",
+      "evidence": "공식몰 판매 페이지, 40개입 44g, 공식몰 표기 47달러, 제조사 동구밭, 국내 유통 하우스바이림 — 2026-12-12 셀러리 항목 확인."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "전소미 본인 유튜브 룸투어와 이를 다룬 하퍼스바자 기사 모두 협찬·유료광고 표기가 없어 비협찬으로 적었습니다(2026-12-20 확인).",
+  "image_source": "브랜드 공식",
+  "image_note": "브랜드 공식 제품 컷. 유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {
+      "label": "BORNTOSTANDOUT 공식몰 드렁크 러버스 코리안 인센스",
+      "url": "https://borntostandout.kr/product/drunk-lovers-korean-incense/1210/",
+      "affiliate": false
+    }
+  ]
+}
