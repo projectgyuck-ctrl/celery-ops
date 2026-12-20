@@ -1,0 +1,55 @@
+{
+  "slug": "dami-astier-hollywood",
+  "no": 323,
+  "category": "취미·취향",
+  "celeb": "김다미",
+  "show": "유튜브 W KOREA · 아스티에 드 빌라트",
+  "episode": "김다미의 애장품 대공개",
+  "broadcast_date": "2022-05-27",
+  "brand": "Astier de Villatte (아스티에 드 빌라트)",
+  "brand_ko": "아스티에 드 빌라트",
+  "product": "할리우드 인센스 125개 (Hollywood Encens)",
+  "price": {
+    "list_price": "",
+    "checked_price": "92,000원",
+    "checked_at": "2026-12-17",
+    "store": "BMK (국내 공식 수입원)",
+    "status": "",
+    "price_note": "2026-12-17 BMK 공식 수입원 사이트 92,000원(배송 3,300원, 15만 원 이상 무료) 재확인. 12-07 쿠팡에는 같은 브랜드의 다른 향만 있어 국내 공식 수입원 가격을 기준으로 둡니다."
+  },
+  "description": "김다미가 '요즘 받은 선물인데 너무 좋아서 많이 쓴다'고 말한 인센스. 청소하고 환기한 뒤 방에 다른 공기를 입히는 의식으로 씁니다. 125개들이 한 상자라 계절마다 향을 바꿔 보는 사람에게도 넉넉합니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 W KOREA",
+      "date": "2022-05-27",
+      "title": "[ENG] 내향인간 끝판왕 김다미의 당장 손민수 하고 싶은 애장품 대.공.개! by W Korea",
+      "url": "https://www.youtube.com/watch?v=KsgG7JDjQ10",
+      "evidence": "2026-12-21 07:56 영상 페이지 표시 누적 조회수 673,936회. 아스티에 드 빌라트 할리우드 인센스를 '청소하고 환기할 때' 피운다고 언급한 장면."
+    },
+    {
+      "outlet": "아스티에 드 빌라트 공식",
+      "date": "2026-12-17",
+      "title": "Hollywood Incense (ENCHLL1)",
+      "url": "https://www.astierdevillatte.com/en/incense-sticks/226-product.html",
+      "evidence": "약 125개, 스틱당 연소 30분, 일본 아와지 제조, 152×63×19mm — 2026-12-17 셀러리 항목 확인."
+    },
+    {
+      "outlet": "BMK (국내 공식 수입원)",
+      "date": "2026-12-17",
+      "title": "아스티에 드 빌라트 할리우드 인센스",
+      "url": "https://bmkltd.kr/product/%ED%95%A0%EB%A6%AC%EC%9A%B0%EB%93%9C-%EC%9D%B8%EC%84%BC%EC%8A%A4/713/",
+      "evidence": "국내 공식 수입원 판매가 92,000원(배송 3,300원, 15만 원 이상 무료) — 2026-12-17 확인."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "W Korea 공식 유튜브의 애장품 소개 영상으로, 영상 설명에 협찬·유료광고 표기가 없어 비협찬으로 적었습니다(2026-12-21 확인).",
+  "image_source": "브랜드 공식",
+  "image_note": "브랜드 공식 제품 컷. 유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {
+      "label": "BMK — 아스티에 드 빌라트 할리우드 인센스",
+      "url": "https://bmkltd.kr/product/%ED%95%A0%EB%A6%AC%EC%9A%B0%EB%93%9C-%EC%9D%B8%EC%84%BC%EC%8A%A4/713/",
+      "affiliate": false
+    }
+  ]
+}
