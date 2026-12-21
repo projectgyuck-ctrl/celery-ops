@@ -1,0 +1,51 @@
+{
+  "slug": "hoyoung-elly-carnation-mirror",
+  "no": 327,
+  "category": "조명·오브제",
+  "celeb": "김호영",
+  "show": "유튜브 〈투머치 김호영〉 · FAM타임스",
+  "episode": "❌광고없음❌ 김호영의 실패 없는 연말 선물 추천",
+  "broadcast_date": "2026-12-18",
+  "brand": "FLOWME (플로미)",
+  "brand_ko": "플로미",
+  "product": "카네이션 미러 스몰 (Carnation Mirror Small, 20×20cm)",
+  "price": {
+    "list_price": "120,000원",
+    "checked_price": "120,000원",
+    "checked_at": "2026-12-22",
+    "store": "FLOWME 공식몰",
+    "status": "",
+    "price_note": "2026-12-22 FLOWME 공식몰 120,000원(무료배송), 29CM 120,000원+배송비 4,000원, 오늘의집 120,000원+배송비 10,000원, CJ온스타일·콜론몰 120,000원. 20×20cm, 거울, 제조 고라니, 대한민국."
+  },
+  "description": "김호영이 연말 선물 추천 영상에서 '욕조 옆이나 선반에 두기 좋다'며 일타쌍피 아이템으로 꼽은 액자형 거울입니다. 이엘리 작가가 그린 카네이션 꽃다발 그림을 거울에 담은 스몰 20×20cm 제품입니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈투머치 김호영〉",
+      "date": "2026-12-18",
+      "title": "❌광고없음❌ 김호영의 실패 없는 연말 선물 추천",
+      "url": "https://www.youtube.com/watch?v=CwdgBuSrtHY",
+      "evidence": "2026-12-22 확인(oEmbed HTTP 200). 08:51 '[이엘리 작가] 카네이션 거울' 구간. 설명란 타임스탬프에 같은 표기, 유료광고·협찬 표기 없음. 2026-12-21 기준 표시 조회수 39.2만."
+    },
+    {
+      "outlet": "FAM타임스",
+      "date": "2026-12-20",
+      "title": "김호영의 연말 선물 추천, 충무로 인테리어 스튜디오에서 고른 센스 있는 아이템들",
+      "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707185",
+      "evidence": "\"이엘리 작가가 그린 그림이 그려진 거울을 언급하며, 사이즈가 다양해 욕조 옆이나 선반 등에 원하는 곳에 배치하기 좋고 그림 작품 같은 느낌을 주는 '일타쌍피' 아이템이라고 설명했다.\" — 2026-12-22 확인."
+    },
+    {
+      "outlet": "FLOWME 공식몰",
+      "date": "2026-12-22",
+      "title": "Carnation Mirror Small | FLOWME",
+      "url": "https://www.flowme.kr/shop/206",
+      "evidence": "이엘리 Carnation Mirror Small, 120,000원(무료배송), 20×20cm — 2026-12-22 확인(HTTP 200)."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "유튜브 〈투머치 김호영〉 연말 선물 추천 영상은 제목이 '❌광고없음❌'이고 설명란에 유료광고·협찬 표기가 없습니다. 이를 기사화한 FAM타임스 2026-12-20 기사에도 협찬·유료광고 표기가 없습니다(2026-12-22 확인). 김호영과 플로미의 모델·앰배서더 계약은 확인되지 않습니다.",
+  "image_source": "브랜드 공식",
+  "image_note": "FLOWME 공식몰 판매 페이지의 제품 컷(Carnation Mirror Small). 유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {"label": "FLOWME 공식몰", "url": "https://www.flowme.kr/shop/206", "affiliate": false}
+  ]
+}
