@@ -1,0 +1,48 @@
+{
+  "slug": "hoyoung-h4024-collagen-ampoule",
+  "no": 356,
+  "category": "욕실·향·패브릭",
+  "celeb": "김호영",
+  "show": "유튜브 〈투머치 김호영〉 · h4024",
+  "episode": "❌광고없음❌ 김호영의 실패 없는 연말 선물 추천",
+  "broadcast_date": "2026-12-18",
+  "brand": "h4024",
+  "brand_ko": "에이치포투포",
+  "product": "멜팅 콜라겐 앰플 (Melting Collagen Ampoule, 6개입 1박스)",
+  "price": {
+    "list_price": "",
+    "checked_price": "109,000원",
+    "checked_at": "2027-01-01",
+    "store": "h4024 공식몰",
+    "status": "",
+    "price_note": "2027-01-01 08시 확인 — h4024 공식몰 109,000원(배송비 3,500원·10만 원 이상 무료, 1박스에 주사기형 용기 6개, is_soldout_icon F·구매 가능). 알파-알부틴 5,000ppm·저분자 마린 콜라겐(500Da)·아세틸헥사펩타이드-8을 담은 미백·주름 개선 이중 기능성 앰플. 해외 공식몰(h4024us) 76.52달러(12-29 확인)."
+  },
+  "description": "김호영이 연말 선물 목록에서 소개한 h4024의 콜라겐 앰플. 꾸덕한 크림 제형이 피부 온도에 닿으면 녹아들어, 이마·입 주변처럼 주름이 신경 쓰이는 부위에 올려 두기 좋다고 전해집니다. 한 박스에 주사기 모양 용기 6개가 들어 있습니다.",
+  "sources": [
+    {
+      "outlet": "유튜브 〈투머치 김호영〉",
+      "date": "2026-12-18",
+      "title": "❌광고없음❌ 김호영의 실패 없는 연말 선물 추천",
+      "url": "https://www.youtube.com/watch?v=CwdgBuSrtHY",
+      "evidence": "2027-01-01 07:53 영상 페이지 표시 원본 조회수 578,156회. 설명란 타임스탬프 17:02 '[h4024] 멜팅 콜라겐 앰플' 구간. 제목에 ❌광고없음❌ 표기, 설명란 유료광고·협찬 표기 없음(2026-12-24·2027-01-01 확인)."
+    },
+    {
+      "outlet": "h4024 공식몰",
+      "date": "2027-01-01",
+      "title": "[h4024] Melting Collagen Ampoule (멜팅 콜라겐 앰플)",
+      "url": "https://h4024.co.kr/product/h4024-melting-collagen-ampoule-open/13/",
+      "evidence": "판매가 109,000원, 1박스에 주사기형 용기 6개, 알파-알부틴 5,000ppm·저분자 마린 콜라겐 500Da — 2027-01-01 08시 페이지 확인(HTTP 200), is_soldout_icon F(구매 가능)."
+    }
+  ],
+  "ppl": "비협찬",
+  "ppl_note": "비협찬 · 유튜브 〈투머치 김호영〉 연말 선물 추천 (제목 ❌광고없음❌·설명란 유료광고·협찬 표기 없음, 2026-12-24·2027-01-01 확인).",
+  "image_source": "브랜드 공식",
+  "image_note": "h4024 공식몰 제품 컷. 유튜브 화면과 셀럽 얼굴은 쓰지 않음.",
+  "links": [
+    {
+      "label": "h4024 공식몰",
+      "url": "https://h4024.co.kr/product/h4024-melting-collagen-ampoule-open/13/",
+      "affiliate": false
+    }
+  ]
+}
